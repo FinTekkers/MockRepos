@@ -16,6 +16,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | Folder | Live page | Mocked RPCs |
 | --- | --- | --- |
 | [`sigma-moves/`](sigma-moves/) | [/free/sigma-moves](https://www.fintekkers.org/free/sigma-moves) (σ moves + chop panel) | Security.Search, Price.Search |
+| [`soma/`](soma/) | [/free/soma](https://www.fintekkers.org/free/soma) (SOMA Treasury holdings) | Position.Search |
 
 ## Running a project
 
