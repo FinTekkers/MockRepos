@@ -1,0 +1,70 @@
+{
+  "recordedAt": "2026-12-03T16:15:28.507Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "securityMetricService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "funds": {
+    "SPY": {
+      "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+      "file": "metrics/SPY.jsonl",
+      "series": {
+        "SHARES_OUTSTANDING": {
+          "messages": 6,
+          "points": 5163,
+          "first": "2006-05-31",
+          "last": "2026-12-02"
+        },
+        "NAV_PER_SHARE": {
+          "messages": 6,
+          "points": 5791,
+          "first": "2003-12-01",
+          "last": "2026-12-02"
+        },
+        "TOTAL_NET_ASSETS": {
+          "messages": 6,
+          "points": 5163,
+          "first": "2006-05-31",
+          "last": "2026-12-02"
+        },
+        "EXPENSE_RATIO": {
+          "messages": 1,
+          "points": 2,
+          "first": "2005-01-28",
+          "last": "2007-01-26"
+        }
+      }
+    },
+    "TQQQ": {
+      "securityUuid": "6da69201-6d90-5dc1-8849-ca1868d9156e",
+      "file": "metrics/TQQQ.jsonl",
+      "series": {
+        "SHARES_OUTSTANDING": {
+          "messages": 5,
+          "points": 4230,
+          "first": "2010-02-09",
+          "last": "2026-12-02"
+        },
+        "NAV_PER_SHARE": {
+          "messages": 5,
+          "points": 4230,
+          "first": "2010-02-09",
+          "last": "2026-12-02"
+        },
+        "TOTAL_NET_ASSETS": {
+          "messages": 5,
+          "points": 4230,
+          "first": "2010-02-09",
+          "last": "2026-12-02"
+        },
+        "EXPENSE_RATIO": {
+          "messages": 1,
+          "points": 6,
+          "first": "2010-02-05",
+          "last": "2026-09-28"
+        }
+      }
+    }
+  }
+}
