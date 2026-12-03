@@ -32,7 +32,8 @@ function streaming<Req, Res>(
       const code = e instanceof MockError ? e.code : grpc.status.INTERNAL;
       const details = e instanceof Error ? e.message : String(e);
       console.warn(`[mock] ${rpc}: ${grpc.status[code]} ${details}`);
-      call.destroy(Object.assign(new Error(details), { code, details }));
+      // grpc-js ends a server stream with a status on an "error" event.
+      call.emit("error", Object.assign(new Error(details), { code, details }));
     }
   };
 }

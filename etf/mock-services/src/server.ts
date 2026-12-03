@@ -39,7 +39,8 @@ function streaming<Req, Res>(
       for (const response of search(store, call.request)) call.write(response);
       call.end();
     } catch (e) {
-      call.destroy(toServiceError(rpc, e));
+      // grpc-js ends a server stream with a status on an "error" event.
+      call.emit("error", toServiceError(rpc, e));
     }
   };
 }
