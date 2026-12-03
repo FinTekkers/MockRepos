@@ -1,0 +1,67 @@
+{
+  "recordedAt": "2026-12-03T15:57:40.998Z",
+  "today": "2026-12-02T12:00:00.000Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083",
+    "valuationService": "127.0.0.1:8080"
+  },
+  "package": "@fintekkers/ledger-models",
+  "cusip": "91282CPU9",
+  "securities": 3179,
+  "prices": {
+    "TIPS-91282CPU9": {
+      "securityUuid": "8aea82e8-18fc-4672-a7e9-a0235739e14d",
+      "file": "prices/TIPS-91282CPU9.jsonl",
+      "rows": 208,
+      "first": {
+        "asOf": "2026-01-30T00:00:00.000Z",
+        "price": "99.78125"
+      },
+      "last": {
+        "asOf": "2026-11-25T00:00:00.000Z",
+        "price": "93.0625"
+      }
+    },
+    "CPI-U-NSA-CUUR0000SA0": {
+      "securityUuid": "15983a73-00c0-5c9f-bc4e-af338e89bf0f",
+      "file": "prices/CPI-U-NSA-CUUR0000SA0.jsonl",
+      "rows": 1365,
+      "first": {
+        "asOf": "1913-01-01T13:30:00.000Z",
+        "price": "9.8"
+      },
+      "last": {
+        "asOf": "2026-10-01T12:30:00.000Z",
+        "price": "337.511"
+      }
+    }
+  },
+  "valuations": 31,
+  "calculatorGrid": {
+    "prices": [
+      "95",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "105"
+    ],
+    "inflation": [
+      "0",
+      "1",
+      "1.5",
+      "2",
+      "2.3",
+      "2.5",
+      "3",
+      "3.5",
+      "4",
+      "5"
+    ]
+  },
+  "pageRequests": 10
+}

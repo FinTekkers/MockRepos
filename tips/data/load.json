@@ -1,0 +1,228 @@
+{
+  "cusip": "91282CPU9",
+  "asOf": {
+    "priceDate": "2026-11-25",
+    "cpiMonths": "CPI-U Aug 2026 and Sep 2026"
+  },
+  "security": {
+    "ok": true,
+    "data": {
+      "cusip": "91282CPU9",
+      "description": "91282CPU9",
+      "issuer": "US Government",
+      "product": "TIPS",
+      "couponRate": "1.875",
+      "frequency": "Semiannual",
+      "payDates": "Jan 15 / Jul 15",
+      "datedDate": "2026-01-15",
+      "datedDateLong": "January 15, 2026",
+      "datedReferenceCpiMonths": "October–November 2025",
+      "maturityDate": "2036-01-15",
+      "maturityDateLong": "January 15, 2036",
+      "index": "CPI-U NSA",
+      "baseCpi": "324.93471",
+      "faceValue": "1000.0",
+      "faceDisplay": "$1,000"
+    }
+  },
+  "price": {
+    "ok": true,
+    "data": {
+      "value": "93.0625",
+      "date": "2026-11-25",
+      "dateLong": "November 25, 2026",
+      "monthYear": "November 2026",
+      "monthName": "November",
+      "nextMonthName": "December",
+      "referenceCpiMonths": "August–September 2026"
+    }
+  },
+  "cpi": {
+    "ok": true,
+    "data": {
+      "readings": [
+        {
+          "label": "CPI-U Aug 2026",
+          "monthName": "August",
+          "value": "334.98"
+        },
+        {
+          "label": "CPI-U Sep 2026",
+          "monthName": "September",
+          "value": "336.94"
+        }
+      ],
+      "months": "CPI-U Aug 2026 and Sep 2026"
+    }
+  },
+  "valuation": {
+    "ok": true,
+    "data": {
+      "referenceCpi": "336.54800",
+      "indexRatio": "1.03574",
+      "inflationVerb": "rose",
+      "inflationPct": "3.57%",
+      "adjustedPrincipal": "$1,035.74",
+      "marketValue": "$970.91",
+      "accruedInterest": "$7.02",
+      "fullValue": "$977.93",
+      "realYield": "2.738",
+      "nextCoupon": "$9.71",
+      "nextCouponDate": "January 15, 2027"
+    }
+  },
+  "projection": {
+    "ok": true,
+    "data": {
+      "rows": [
+        {
+          "date": "Jan 15, 2027",
+          "indexRatio": "1.04095",
+          "coupon": "$9.76",
+          "principal": null,
+          "total": "$9.76"
+        },
+        {
+          "date": "Jul 15, 2027",
+          "indexRatio": "1.05966",
+          "coupon": "$9.93",
+          "principal": null,
+          "total": "$9.93"
+        },
+        {
+          "date": "Jan 15, 2028",
+          "indexRatio": "1.07902",
+          "coupon": "$10.12",
+          "principal": null,
+          "total": "$10.12"
+        },
+        {
+          "date": "Jul 15, 2028",
+          "indexRatio": "1.09852",
+          "coupon": "$10.30",
+          "principal": null,
+          "total": "$10.30"
+        },
+        {
+          "date": "Jan 15, 2029",
+          "indexRatio": "1.11859",
+          "coupon": "$10.49",
+          "principal": null,
+          "total": "$10.49"
+        },
+        {
+          "date": "Jul 15, 2029",
+          "indexRatio": "1.13869",
+          "coupon": "$10.68",
+          "principal": null,
+          "total": "$10.68"
+        },
+        {
+          "date": "Jan 15, 2030",
+          "indexRatio": "1.15949",
+          "coupon": "$10.87",
+          "principal": null,
+          "total": "$10.87"
+        },
+        {
+          "date": "Jul 15, 2030",
+          "indexRatio": "1.18033",
+          "coupon": "$11.07",
+          "principal": null,
+          "total": "$11.07"
+        },
+        {
+          "date": "Jan 15, 2031",
+          "indexRatio": "1.20189",
+          "coupon": "$11.27",
+          "principal": null,
+          "total": "$11.27"
+        },
+        {
+          "date": "Jul 15, 2031",
+          "indexRatio": "1.22349",
+          "coupon": "$11.47",
+          "principal": null,
+          "total": "$11.47"
+        },
+        {
+          "date": "Jan 15, 2032",
+          "indexRatio": "1.24584",
+          "coupon": "$11.68",
+          "principal": null,
+          "total": "$11.68"
+        },
+        {
+          "date": "Jul 15, 2032",
+          "indexRatio": "1.26836",
+          "coupon": "$11.89",
+          "principal": null,
+          "total": "$11.89"
+        },
+        {
+          "date": "Jan 15, 2033",
+          "indexRatio": "1.29153",
+          "coupon": "$12.11",
+          "principal": null,
+          "total": "$12.11"
+        },
+        {
+          "date": "Jul 15, 2033",
+          "indexRatio": "1.31474",
+          "coupon": "$12.33",
+          "principal": null,
+          "total": "$12.33"
+        },
+        {
+          "date": "Jan 15, 2034",
+          "indexRatio": "1.33876",
+          "coupon": "$12.55",
+          "principal": null,
+          "total": "$12.55"
+        },
+        {
+          "date": "Jul 15, 2034",
+          "indexRatio": "1.36282",
+          "coupon": "$12.78",
+          "principal": null,
+          "total": "$12.78"
+        },
+        {
+          "date": "Jan 15, 2035",
+          "indexRatio": "1.38772",
+          "coupon": "$13.01",
+          "principal": null,
+          "total": "$13.01"
+        },
+        {
+          "date": "Jul 15, 2035",
+          "indexRatio": "1.41266",
+          "coupon": "$13.24",
+          "principal": null,
+          "total": "$13.24"
+        },
+        {
+          "date": "Jan 15, 2036",
+          "indexRatio": "1.43847",
+          "coupon": "$13.49",
+          "principal": null,
+          "total": "$13.49"
+        },
+        {
+          "date": "Jan 15, 2036",
+          "indexRatio": "1.43847",
+          "coupon": null,
+          "principal": "$1,438.47",
+          "total": "$1,438.47"
+        }
+      ],
+      "totalReceived": "$1,657.51",
+      "assumption": "Assumes CPI-U keeps rising 3.7% a year, its change over the 12 months to October 2026.",
+      "treasuryNote": "October 2025 uses Treasury's official TIPS index (325.604), as BLS published no October 2025 CPI."
+    }
+  },
+  "calculator": {
+    "years": "9.15",
+    "inflation": "2.30"
+  }
+}
