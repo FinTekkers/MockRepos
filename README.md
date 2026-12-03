@@ -19,6 +19,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`soma/`](soma/) | [/free/soma](https://www.fintekkers.org/free/soma) (SOMA Treasury holdings) | Position.Search |
 | [`tips/`](tips/) | [/free/tips](https://www.fintekkers.org/free/tips) (TIPS, CPI-U, projected cashflows, calculator) | Security.Search, Price.Search, Valuation.RunValuation (replay) |
 | [`tech-vs-sp500/`](tech-vs-sp500/) | [/free/tech-vs-sp500](https://www.fintekkers.org/free/tech-vs-sp500) (tech's drawdown vs the S&P 500) | Security.Search, Price.Search |
+| [`corporate-bond/`](corporate-bond/) | [/free/corporate-bond/crwv-2030](https://www.fintekkers.org/free/corporate-bond/crwv-2030) (CoreWeave 9.25% 2030: calculator, cash flows, price/yield sweep) | Security.Search, Valuation.RunValuation (replay) |
 | [`etf/`](etf/) | [/free/etf/spy](https://www.fintekkers.org/free/etf/spy), [/free/etf/tqqq](https://www.fintekkers.org/free/etf/tqqq) (shares outstanding, flows vs market move, fee revenue) | Security.Search, SecurityMetric.Search, SecurityMetric.GetLatest |
 | [`request/`](request/) | [/free/request](https://www.fintekkers.org/free/request) (request-a-free-analysis form; mails to a local `outbox/`) | none (no gRPC; Gmail SMTP replaced by an outbox mock) |
 

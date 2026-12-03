@@ -1,0 +1,23 @@
+{
+  "recordedAt": "2026-12-03T16:26:59.498Z",
+  "now": "2026-12-03T16:26:55.070Z",
+  "tradeDate": "2026-12-03",
+  "settlementDate": "2026-12-04",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "valuationService": "127.0.0.1:8080"
+  },
+  "package": "@fintekkers/ledger-models",
+  "isin": "USU2069EAA83",
+  "securities": 1,
+  "securitySearches": 2,
+  "valuations": 823,
+  "pageValuations": 23,
+  "calculatorGrid": {
+    "from": "60",
+    "to": "110",
+    "step": "0.125",
+    "tradeDate": "2026-12-03",
+    "prices": 401
+  }
+}
