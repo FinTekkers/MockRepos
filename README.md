@@ -18,6 +18,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`sigma-moves/`](sigma-moves/) | [/free/sigma-moves](https://www.fintekkers.org/free/sigma-moves) (σ moves + chop panel) | Security.Search, Price.Search |
 | [`soma/`](soma/) | [/free/soma](https://www.fintekkers.org/free/soma) (SOMA Treasury holdings) | Position.Search |
 | [`tips/`](tips/) | [/free/tips](https://www.fintekkers.org/free/tips) (TIPS, CPI-U, projected cashflows, calculator) | Security.Search, Price.Search, Valuation.RunValuation (replay) |
+| [`tech-vs-sp500/`](tech-vs-sp500/) | [/free/tech-vs-sp500](https://www.fintekkers.org/free/tech-vs-sp500) (tech's drawdown vs the S&P 500) | Security.Search, Price.Search |
 
 ## Running a project
 
