@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-12-03T15:05:02.841Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "tickers": {
+    "SPY": {
+      "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+      "file": "prices/SPY.jsonl",
+      "rows": 8519,
+      "first": {
+        "asOf": "1993-01-29T00:00:00Z",
+        "price": "24.053514"
+      },
+      "last": {
+        "asOf": "2026-12-02T00:00:00Z",
+        "price": "738.859985"
+      }
+    },
+    "TQQQ": {
+      "securityUuid": "6da69201-6d90-5dc1-8849-ca1868d9156e",
+      "file": "prices/TQQQ.jsonl",
+      "rows": 4228,
+      "first": {
+        "asOf": "2010-02-11T00:00:00Z",
+        "price": "0.205185"
+      },
+      "last": {
+        "asOf": "2026-12-02T00:00:00Z",
+        "price": "52.27"
+      }
+    }
+  }
+}

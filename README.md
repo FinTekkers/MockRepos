@@ -1,0 +1,204 @@
+# FinTekkers MockRepos
+
+Each folder here is a **standalone, offline copy of one free page** on
+https://www.fintekkers.org/free. Each one contains:
+
+- the raw data, recorded from the live services;
+- a mock gRPC backend, in memory, with no Postgres;
+- the page's main content (no nav or footer), running the page's own server
+  load and pure functions, so the numbers match the live page.
+
+Nothing is shared between folders. Each has its own `package.json`,
+lockfile, README and scripts, and can be copied out on its own.
+
+## Projects
+
+| Folder | Live page | Mocked RPCs |
+| --- | --- | --- |
+| [`sigma-moves/`](sigma-moves/) | [/free/sigma-moves](https://www.fintekkers.org/free/sigma-moves) (σ moves + chop panel) | Security.Search, Price.Search |
+
+## Running a project
+
+```sh
+cd <project>
+npm install        # the only step that uses the network (public npm registry)
+npm run dev        # mock gRPC server + web app on 127.0.0.1; see the project README for ports
+npm test           # unit tests, offline guard loaded
+npm run test:offline   # the same inside a loopback-only network namespace
+```
+
+Node 20 or later.
+
+## The pattern
+
+Every project has the same layout, so you can move between them easily:
+
+```
+<project>/
+  README.md        sources and versions, data sizes, mocked RPCs, verification
+  package.json     @fintekkers/ledger-models pinned; dev/start/test/test:offline/check/record
+  .npmrc           update-notifier/fund/audit off (npm must not phone home)
+  data/            the raw data: recorded ledger-models messages, JSON Lines
+  shared/
+    ledger.ts        the one loader for @fintekkers/ledger-models
+    offline-guard.mjs  throws on any non-loopback socket, DNS lookup or fetch
+  mock-services/   grpc-js server implementing only the page's RPCs over data/
+    src/{store,services,server}.ts, test/
+  web/             SvelteKit app: the page's route, server load, components, tests
+  scripts/
+    dev.mjs          starts both halves with the guard preloaded
+    test-offline.sh  npm test inside a loopback-only namespace
+    record.ts        how data/ was produced (not needed to run)
+```
+
+## Adding a page
+
+To add a page, copy `sigma-moves/` and adapt it. Work through these steps
+in order.
+
+### 1. Rules every page follows
+
+- **No network at run or test time.** `npm install` is the only step that
+  may use the network.
+  - Loopback (127.0.0.1) between the mock gRPC server and the web app is
+    allowed. Nothing may resolve or connect to anything else: FinTekkers
+    hosts, the broker, Postgres, Google Fonts, CDNs or analytics.
+  - This is enforced in three ways:
+    - `shared/offline-guard.mjs` is loaded by vitest (`setupFiles`) and by
+      every process `npm run dev` / `start` / `mock` / `web` starts
+      (`node --import`);
+    - `npm run test:offline` runs the suite in a loopback-only network
+      namespace;
+    - the project's `offline-guard.test.ts` checks that the guard works.
+
+    Keep all three. Report both the guard run and the namespace run in the
+    project README.
+- **Use the published package, not copied protos.** Use
+  `@fintekkers/ledger-models` from npm:
+  - pin it in `package.json`, at the same version for mock-services, web and
+    the recorder;
+  - load it only through `shared/ledger.ts`;
+  - record the version in the README.
+
+  Use its generated messages and grpc-js service definitions
+  (`*_grpc_pb.js` exports `PriceService`, `PriceClient`, …), plus the
+  wrappers where the live page uses them. Don't add a `protos/` folder.
+- **The raw data is `data/`.** It holds the messages the live services
+  returned, as JSON Lines: one message per line,
+  `{readable summary fields…, "proto": "<base64 binary>"}`.
+  - `proto` is the data. The mock decodes it with
+    `<Message>.deserializeBinary`.
+  - The summary fields make diffs readable. Add a test that they match
+    `proto`.
+  - Keep `data/` to a few MB per project and note sizes in the README.
+- **Keep the page's own code.** Copy the route's `+page.svelte`,
+  `+page.server.ts`, its `src/lib/server/free-*.ts` load, its
+  `src/lib/free/*` pure functions and its `src/components/free/*`
+  components from ui-service's `origin/main` (`git show origin/main:<path>`;
+  never touch the `/opt/fintekkers` checkouts).
+  - Make only the changes the mock needs:
+    - remove the API key;
+    - point the clients at `MOCK_GRPC_ADDR` with insecure credentials;
+    - fix the import paths;
+    - trim shared modules such as `charts.ts` to what the page uses.
+  - Say at the top of each changed file what changed. Copy the page's unit
+    tests and fixtures, and make them pass.
+- **Reduced front end.** `+layout.svelte` keeps only the `ft-theme.css`
+  tokens, `@fontsource/ibm-plex-sans` / `-mono` and the content column. No
+  FreeNav, FreeHeader, request band, footer, analytics or Google Fonts
+  `<link>`. Plotly comes from `plotly.js-dist` in `node_modules` (the
+  component's dynamic import already does this).
+
+### 2. Find what the page calls
+
+Read the route's `+page.server.ts` and follow every server load down to the
+gRPC calls. Common ones:
+
+- `src/lib/server/closes.ts`: Security.Search + Price.Search;
+- `$lib/security` (`FetchSecurity`);
+- security-metric, position or valuation clients in `src/lib/server/*`.
+
+Note every RPC, the requests it sends (filters, `limit`, `as_of`,
+`date_range`) and which response fields the page reads.
+
+### 3. Record
+
+Write `scripts/record.ts`:
+
+- build the page's exact requests (export the builders from the copied
+  server module, as `sigma-moves` does from `closes.ts`);
+- send them straight to the live services on the FinTekkers box, with no
+  broker or key: ledger 127.0.0.1:8082 (securities, transactions, positions,
+  portfolios), price 127.0.0.1:8083 (prices, security metrics), valuation
+  127.0.0.1:8080;
+- save the returned messages unchanged.
+
+Fail on truncated or warned responses rather than saving a partial history.
+Record and fetch the live page at about the same time, so the data dates
+match.
+
+### 4. Mock
+
+In `mock-services/src/services.ts`, write each RPC as a pure function:
+request message in, response messages out.
+
+- Copy the live semantics the page relies on from the service source
+  (`/opt/fintekkers/price-service-rust/src/service/grpc.rs`, ledger-service,
+  valuation-service): bounds, ordering, the default `limit` and its warning,
+  `truncated` / `row_cap`, and the error codes.
+- Reject what you don't implement (`INVALID_ARGUMENT` / `UNIMPLEMENTED`).
+  Never silently ignore a filter.
+- Register only those handlers in `server.ts`; grpc-js answers
+  `UNIMPLEMENTED` for the rest.
+- Test the services in-process (no socket). Add one end-to-end test of the
+  page's read over a loopback server on port 0.
+
+### 5. Verify
+
+Run, in this order:
+
+- `npm test`
+- `npm run test:offline`
+- `npm run check`
+- `npm run dev` inside the namespace (`sh scripts/test-offline.sh npm run dev`),
+  with a headless browser logging requests: expect 0 non-loopback requests
+  and both charts rendered.
+
+Then compare the page's key figures, and ideally the whole serialised load
+payload, with the live page's HTML for the same data date. Write the results
+into the project README.
+
+### Pitfalls found on sigma-moves
+
+- **ledger-models is CommonJS.** Its `*_pb.js` export through
+  `goog.object.extend`, which ESM named imports can't see. `shared/ledger.ts`
+  uses `createRequire` with deep `.js` paths, which works under tsx, vitest
+  and Vite SSR. Don't import the package root: `index.js` logs "Done" and
+  pulls in unrelated services.
+- **The package ships `.ts` sources next to `.d.ts`.** svelte-check then
+  type-checks them, and fails under `verbatimModuleSyntax`. `web/tsconfig.json`
+  sets `"verbatimModuleSyntax": false`.
+- **Field names change between versions.** Price field 10 is `getMid()` in
+  ledger-models 1.1.64 (ui-service's lockfile) and `getPrice()` in 1.1.77.
+  Use the version you pin.
+- **The live services reject a `LocalTimestampProto` without `time_zone`.**
+  `ZonedDateTime.from(...).toProto()` sets it. The mock enforces it too.
+- **Weekend dates.** Closes are stamped at 00:00 UTC on trading days only,
+  so test date ranges against real trading days.
+- **Unprivileged `unshare -rn` is blocked on the FinTekkers box** (AppArmor).
+  `test-offline.sh` falls back to `sudo -n unshare -n` and drops back to the
+  user. Elsewhere use a VM or CI runner, or rely on the guard.
+- **SvelteKit vs a lighter framework.** SvelteKit (Svelte 4, Kit 2, Vite 5)
+  was chosen so the route, load and components copy over almost verbatim.
+  ui-service is Svelte 3 / Kit 1, and its syntax runs unchanged on Svelte 4.
+  `svelte.config.js` has no adapter, because only the dev server is used.
+  SvelteKit reads `svelte.config.js` from the working directory, so the `web`
+  scripts `cd web` first.
+- **Heavy work on the live box.** `nice` npm installs and test runs. Never
+  `pkill -f`; stop processes by PID.
+
+## Repo
+
+- One folder per page.
+- Commit each project's `package-lock.json`.
+- `node_modules/` and `web/.svelte-kit/` are ignored.
