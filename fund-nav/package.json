@@ -1,0 +1,36 @@
+{
+  "name": "fintekkers-fund-nav",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter project: daily NAV for a small illustrative fund (recorded FinTekkers closes for SPY, XLK and two Treasuries, plus cash), fee accruals, forward-priced subscriptions and redemptions, optional swing pricing. SvelteKit, no gRPC.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "cd web && svelte-kit sync",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "test": "vitest run",
+    "test:offline": "sh scripts/test-offline.sh",
+    "check": "cd web && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "web": "cd web && node --import ../shared/offline-guard.mjs ../node_modules/vite/bin/vite.js dev"
+  },
+  "dependencies": {
+    "@fintekkers/ledger-models": "1.1.77",
+    "@fontsource/ibm-plex-mono": "^5.0.0",
+    "@fontsource/ibm-plex-sans": "^5.0.0",
+    "decimal.js": "^10.4.3",
+    "google-protobuf": "^4.0.2"
+  },
+  "devDependencies": {
+    "@sveltejs/kit": "^2.5.0",
+    "@sveltejs/vite-plugin-svelte": "^3.0.0",
+    "@types/node": "^20.0.0",
+    "svelte": "^4.2.0",
+    "svelte-check": "^3.6.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.1.0",
+    "vitest": "^2.0.0"
+  }
+}

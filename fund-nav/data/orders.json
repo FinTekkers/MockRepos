@@ -1,0 +1,14 @@
+{
+  "_note": "SYNTHETIC capital activity: invented investors and orders for this starter. receivedAt is local time at the fund (America/New_York); orders received after the 12:00 cut-off, or on a non-dealing day, deal at the next dealing day's NAV (forward pricing).",
+  "orders": [
+    { "id": "S-001", "investor": "Investor A (synthetic)", "type": "subscription", "amount": "250000.00", "receivedAt": "2026-09-08T09:15" },
+    { "id": "S-002", "investor": "Investor B (synthetic)", "type": "subscription", "amount": "1200000.00", "receivedAt": "2026-09-15T16:40" },
+    { "id": "R-001", "investor": "Investor C (synthetic)", "type": "redemption", "units": "3000", "receivedAt": "2026-09-24T11:05" },
+    { "id": "S-003", "investor": "Investor D (synthetic)", "type": "subscription", "amount": "400000.00", "receivedAt": "2026-10-03T10:00" },
+    { "id": "R-002", "investor": "Investor A (synthetic)", "type": "redemption", "units": "1000", "receivedAt": "2026-10-05T08:30" },
+    { "id": "R-003", "investor": "Investor E (synthetic)", "type": "redemption", "units": "15000", "receivedAt": "2026-10-21T11:59" },
+    { "id": "S-004", "investor": "Investor F (synthetic)", "type": "subscription", "amount": "300000.00", "receivedAt": "2026-10-21T10:20" },
+    { "id": "S-005", "investor": "Investor B (synthetic)", "type": "subscription", "amount": "750000.00", "receivedAt": "2026-11-10T12:30" },
+    { "id": "R-004", "investor": "Investor D (synthetic)", "type": "redemption", "units": "2500", "receivedAt": "2026-11-20T09:45" }
+  ]
+}

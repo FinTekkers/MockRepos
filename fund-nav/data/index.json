@@ -1,0 +1,13 @@
+{
+  "_note": "Provenance of data/. prices/ are verbatim copies (lines filtered to 2026-09-01..2026-11-25) of recordings already in other MockRepos folders; fund.json and orders.json are ILLUSTRATIVE / SYNTHETIC.",
+  "copiedAt": "2026-12-07",
+  "package": "@fintekkers/ledger-models",
+  "window": { "from": "2026-09-01", "to": "2026-11-25" },
+  "series": {
+    "SPY": { "file": "prices/SPY.jsonl", "rows": 61, "source": "portfolio-performance/data/prices/SPY.jsonl (recorded 2026-12-07 from price service 127.0.0.1:8083)" },
+    "XLK": { "file": "prices/XLK.jsonl", "rows": 61, "source": "portfolio-performance/data/prices/XLK.jsonl (recorded 2026-12-07 from price service 127.0.0.1:8083)" },
+    "91282CJN2": { "file": "prices/91282CJN2.jsonl", "rows": 59, "source": "price-validation/data/prices/91282CJN2.jsonl (FedInvest, recorded 2026-12-07)" },
+    "91282CPJ4": { "file": "prices/91282CPJ4.jsonl", "rows": 59, "source": "price-validation/data/prices/91282CPJ4.jsonl (FedInvest, recorded 2026-12-07)" }
+  },
+  "bondTerms": "coupon, issue and maturity as in yield-curve/data/securities.jsonl: 91282CJN2 4.375% 2023-11-30 -> 2028-11-30; 91282CPJ4 4% 2025-11-17 -> 2035-11-15"
+}

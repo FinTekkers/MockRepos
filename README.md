@@ -51,6 +51,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`rebalancer/`](rebalancer/) | none (starter) | Drift vs target weights with absolute or relative bands, whole-share trade list, cash buffer, minimum trade, cash-flow-only mode; ports 5205 / 50082. Mocks Security.Search, Price.Search |
 | [`fx-revaluation/`](fx-revaluation/) | none (starter) | Illustrative seven-currency book revalued to USD with recorded FX spot: P&L split into local, FX and cross effects by currency and position; ports 5208 / 50085. Mocks Security.Search, Price.Search |
 | [`frn-coupons/`](frn-coupons/) | none (starter) | Treasury FRN coupons from 13-week bill auctions (money-market yield, lockout, daily accrual), past coupons and projected next coupon; ports 5209 / 50086. Mocks Security.Search, Price.Search |
+| [`fund-nav/`](fund-nav/) | none (starter) | Illustrative fund NAV (SPY, XLK, two Treasuries, cash): accrued income and fees, forward-priced subscriptions and redemptions, swing pricing; port 5212. No gRPC |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

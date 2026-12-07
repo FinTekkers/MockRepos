@@ -1,0 +1,26 @@
+{
+  "_note": "ILLUSTRATIVE fund: the name, holdings, starting cash, units and fee terms are made up for this starter. Only the closes in data/prices/ are recorded FinTekkers market data.",
+  "name": "Illustrative Balanced Fund (synthetic)",
+  "currency": "USD",
+  "inception": "2026-09-01",
+  "initialUnits": "500000",
+  "initialCash": "1500000.00",
+  "holdings": [
+    { "kind": "equity", "id": "SPY", "name": "SPDR S&P 500 ETF", "shares": "26000" },
+    { "kind": "equity", "id": "XLK", "name": "Technology Select Sector SPDR ETF", "shares": "40000" },
+    { "kind": "bond", "id": "91282CJN2", "name": "UST 4.375% 30 Nov 2028", "face": "12000000", "coupon": "0.04375", "maturity": "2028-11-30" },
+    { "kind": "bond", "id": "91282CPJ4", "name": "UST 4% 15 Nov 2035", "face": "10000000", "coupon": "0.04", "maturity": "2035-11-15" }
+  ],
+  "fees": {
+    "managementRate": "0.0075",
+    "adminFeeAnnual": "60000.00"
+  },
+  "dealing": {
+    "cutoff": "12:00",
+    "timeZone": "America/New_York"
+  },
+  "swing": {
+    "threshold": "0.02",
+    "factor": "0.0025"
+  }
+}
