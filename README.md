@@ -53,6 +53,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`frn-coupons/`](frn-coupons/) | none (starter) | Treasury FRN coupons from 13-week bill auctions (money-market yield, lockout, daily accrual), past coupons and projected next coupon; ports 5209 / 50086. Mocks Security.Search, Price.Search |
 | [`fund-nav/`](fund-nav/) | none (starter) | Illustrative fund NAV (SPY, XLK, two Treasuries, cash): accrued income and fees, forward-priced subscriptions and redemptions, swing pricing; port 5212. No gRPC |
 | [`fee-calculator/`](fee-calculator/) | none (starter) | REST API: management fees (daily accrual or quarterly on average/ending AUM) and performance fees with high-water mark, hard/soft hurdle, catch-up and crystallisation; port 5213. No gRPC |
+| [`credit-spread/`](credit-spread/) | none (starter) | CoreWeave 9.25% 2030 vs the Treasury curve over 62 dates: bond yield, G-spread and Z-spread (repricing-checked); ports 5210 / 50087. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

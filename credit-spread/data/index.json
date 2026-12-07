@@ -1,0 +1,359 @@
+{
+  "recordedAt": "2026-12-07T22:30:51.205Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "bond": {
+    "isin": "USU2069EAA83",
+    "uuid": "0a231ac1-55dd-4005-8b0d-5f315daf033f",
+    "window": [
+      "2026-08-01",
+      "2026-11-25"
+    ],
+    "closes": 65
+  },
+  "liveSecuritySearch": {
+    "TBILL": 1719,
+    "TREASURY_NOTE": 1135,
+    "TREASURY_BOND": 158
+  },
+  "securities": {
+    "file": "securities.jsonl",
+    "rows": 78,
+    "treasuries": 77
+  },
+  "prices": {
+    "bond": "prices/bond.jsonl",
+    "treasuries": "prices/treasuries.jsonl",
+    "treasuryRows": 829
+  },
+  "dates": {
+    "2026-08-27": {
+      "livePrices": 961,
+      "treasuryPrices": 386,
+      "kept": 13
+    },
+    "2026-08-28": {
+      "livePrices": 961,
+      "treasuryPrices": 386,
+      "kept": 13
+    },
+    "2026-08-31": {
+      "livePrices": 963,
+      "treasuryPrices": 387,
+      "kept": 13
+    },
+    "2026-09-01": {
+      "livePrices": 967,
+      "treasuryPrices": 387,
+      "kept": 13
+    },
+    "2026-09-02": {
+      "livePrices": 980,
+      "treasuryPrices": 404,
+      "kept": 15
+    },
+    "2026-09-03": {
+      "livePrices": 963,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-04": {
+      "livePrices": 963,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-07": {
+      "livePrices": 2,
+      "treasuryPrices": 0,
+      "kept": 0
+    },
+    "2026-09-08": {
+      "livePrices": 964,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-09": {
+      "livePrices": 970,
+      "treasuryPrices": 395,
+      "kept": 14
+    },
+    "2026-09-10": {
+      "livePrices": 963,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-11": {
+      "livePrices": 963,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-14": {
+      "livePrices": 964,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-15": {
+      "livePrices": 964,
+      "treasuryPrices": 389,
+      "kept": 13
+    },
+    "2026-09-16": {
+      "livePrices": 973,
+      "treasuryPrices": 398,
+      "kept": 13
+    },
+    "2026-09-17": {
+      "livePrices": 963,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-18": {
+      "livePrices": 963,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-21": {
+      "livePrices": 964,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-09-22": {
+      "livePrices": 964,
+      "treasuryPrices": 389,
+      "kept": 13
+    },
+    "2026-09-23": {
+      "livePrices": 972,
+      "treasuryPrices": 397,
+      "kept": 14
+    },
+    "2026-09-24": {
+      "livePrices": 964,
+      "treasuryPrices": 389,
+      "kept": 13
+    },
+    "2026-09-25": {
+      "livePrices": 964,
+      "treasuryPrices": 389,
+      "kept": 13
+    },
+    "2026-09-28": {
+      "livePrices": 965,
+      "treasuryPrices": 389,
+      "kept": 13
+    },
+    "2026-09-29": {
+      "livePrices": 965,
+      "treasuryPrices": 390,
+      "kept": 13
+    },
+    "2026-09-30": {
+      "livePrices": 978,
+      "treasuryPrices": 402,
+      "kept": 15
+    },
+    "2026-10-01": {
+      "livePrices": 972,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-10-02": {
+      "livePrices": 967,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-10-05": {
+      "livePrices": 968,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-10-06": {
+      "livePrices": 968,
+      "treasuryPrices": 392,
+      "kept": 13
+    },
+    "2026-10-07": {
+      "livePrices": 979,
+      "treasuryPrices": 403,
+      "kept": 15
+    },
+    "2026-10-08": {
+      "livePrices": 968,
+      "treasuryPrices": 392,
+      "kept": 13
+    },
+    "2026-10-09": {
+      "livePrices": 968,
+      "treasuryPrices": 392,
+      "kept": 13
+    },
+    "2026-10-12": {
+      "livePrices": 510,
+      "treasuryPrices": 0,
+      "kept": 0
+    },
+    "2026-10-13": {
+      "livePrices": 963,
+      "treasuryPrices": 393,
+      "kept": 13
+    },
+    "2026-10-14": {
+      "livePrices": 970,
+      "treasuryPrices": 401,
+      "kept": 13
+    },
+    "2026-10-15": {
+      "livePrices": 960,
+      "treasuryPrices": 392,
+      "kept": 13
+    },
+    "2026-10-16": {
+      "livePrices": 960,
+      "treasuryPrices": 392,
+      "kept": 13
+    },
+    "2026-10-19": {
+      "livePrices": 961,
+      "treasuryPrices": 392,
+      "kept": 13
+    },
+    "2026-10-20": {
+      "livePrices": 959,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-10-21": {
+      "livePrices": 980,
+      "treasuryPrices": 410,
+      "kept": 18
+    },
+    "2026-10-22": {
+      "livePrices": 958,
+      "treasuryPrices": 390,
+      "kept": 13
+    },
+    "2026-10-23": {
+      "livePrices": 958,
+      "treasuryPrices": 390,
+      "kept": 13
+    },
+    "2026-10-26": {
+      "livePrices": 959,
+      "treasuryPrices": 390,
+      "kept": 13
+    },
+    "2026-10-27": {
+      "livePrices": 958,
+      "treasuryPrices": 390,
+      "kept": 13
+    },
+    "2026-10-28": {
+      "livePrices": 970,
+      "treasuryPrices": 402,
+      "kept": 13
+    },
+    "2026-10-29": {
+      "livePrices": 959,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-10-30": {
+      "livePrices": 956,
+      "treasuryPrices": 388,
+      "kept": 13
+    },
+    "2026-11-02": {
+      "livePrices": 965,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-11-03": {
+      "livePrices": 960,
+      "treasuryPrices": 391,
+      "kept": 13
+    },
+    "2026-11-04": {
+      "livePrices": 983,
+      "treasuryPrices": 408,
+      "kept": 18
+    },
+    "2026-11-05": {
+      "livePrices": 974,
+      "treasuryPrices": 402,
+      "kept": 13
+    },
+    "2026-11-06": {
+      "livePrices": 974,
+      "treasuryPrices": 402,
+      "kept": 13
+    },
+    "2026-11-09": {
+      "livePrices": 975,
+      "treasuryPrices": 402,
+      "kept": 13
+    },
+    "2026-11-10": {
+      "livePrices": 984,
+      "treasuryPrices": 412,
+      "kept": 14
+    },
+    "2026-11-11": {
+      "livePrices": 511,
+      "treasuryPrices": 2,
+      "kept": 2
+    },
+    "2026-11-12": {
+      "livePrices": 972,
+      "treasuryPrices": 400,
+      "kept": 13
+    },
+    "2026-11-13": {
+      "livePrices": 974,
+      "treasuryPrices": 402,
+      "kept": 13
+    },
+    "2026-11-16": {
+      "livePrices": 972,
+      "treasuryPrices": 399,
+      "kept": 13
+    },
+    "2026-11-17": {
+      "livePrices": 970,
+      "treasuryPrices": 398,
+      "kept": 13
+    },
+    "2026-11-18": {
+      "livePrices": 984,
+      "treasuryPrices": 407,
+      "kept": 14
+    },
+    "2026-11-19": {
+      "livePrices": 969,
+      "treasuryPrices": 397,
+      "kept": 13
+    },
+    "2026-11-20": {
+      "livePrices": 973,
+      "treasuryPrices": 401,
+      "kept": 13
+    },
+    "2026-11-23": {
+      "livePrices": 974,
+      "treasuryPrices": 401,
+      "kept": 13
+    },
+    "2026-11-24": {
+      "livePrices": 972,
+      "treasuryPrices": 400,
+      "kept": 13
+    },
+    "2026-11-25": {
+      "livePrices": 991,
+      "treasuryPrices": 414,
+      "kept": 14
+    }
+  }
+}
