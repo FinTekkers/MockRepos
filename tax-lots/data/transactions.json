@@ -1,0 +1,29 @@
+{
+  "_note": "SYNTHETIC, ILLUSTRATIVE DATA. These trades, prices, fees and marks were made up for this starter project to exercise the lot-relief rules (FIFO/LIFO/HIFO/specific lot/average cost, short vs long term, wash sales). They are not market data and not anyone's real account. The tickers are real US equities only so the examples read naturally.",
+  "account": "Illustrative taxable brokerage account (synthetic)",
+  "currency": "USD",
+  "marks": {
+    "_note": "Synthetic marks used as the default price for GET /lots. Not market closes.",
+    "date": "2026-11-25",
+    "prices": { "AAPL": "235.00", "MSFT": "470.00", "NVDA": "180.00" }
+  },
+  "transactions": [
+    { "id": "aapl-1", "date": "2024-01-10", "ticker": "AAPL", "side": "BUY",  "quantity": "100", "price": "150.00", "fees": "1.00" },
+    { "id": "aapl-2", "date": "2024-06-03", "ticker": "AAPL", "side": "BUY",  "quantity": "50",  "price": "180.00" },
+    { "id": "aapl-3", "date": "2025-02-14", "ticker": "AAPL", "side": "BUY",  "quantity": "50",  "price": "210.00" },
+    { "id": "aapl-4", "date": "2025-03-05", "ticker": "AAPL", "side": "SELL", "quantity": "120", "price": "200.00", "fees": "1.20" },
+    { "id": "aapl-5", "date": "2026-04-20", "ticker": "AAPL", "side": "SELL", "quantity": "40",  "price": "230.00", "lots": [{ "lot": "aapl-3", "quantity": "40" }] },
+
+    { "id": "msft-1", "date": "2025-01-15", "ticker": "MSFT", "side": "BUY",  "quantity": "40",  "price": "420.00" },
+    { "id": "msft-2", "date": "2025-08-01", "ticker": "MSFT", "side": "SELL", "quantity": "40",  "price": "380.00" },
+    { "id": "msft-3", "date": "2025-08-20", "ticker": "MSFT", "side": "BUY",  "quantity": "40",  "price": "390.00" },
+    { "id": "msft-4", "date": "2026-09-10", "ticker": "MSFT", "side": "SELL", "quantity": "20",  "price": "450.00" },
+
+    { "id": "nvda-1", "date": "2024-03-01", "ticker": "NVDA", "side": "BUY",  "quantity": "30",  "price": "80.00" },
+    { "id": "nvda-2", "date": "2024-09-03", "ticker": "NVDA", "side": "BUY",  "quantity": "30",  "price": "110.00" },
+    { "id": "nvda-3", "date": "2025-01-06", "ticker": "NVDA", "side": "BUY",  "quantity": "30",  "price": "140.00" },
+    { "id": "nvda-4", "date": "2025-06-16", "ticker": "NVDA", "side": "SELL", "quantity": "45",  "price": "130.00", "lots": [{ "lot": "nvda-3", "quantity": "30" }, { "lot": "nvda-1", "quantity": "15" }] },
+    { "id": "nvda-5", "date": "2026-02-02", "ticker": "NVDA", "side": "BUY",  "quantity": "20",  "price": "175.00" },
+    { "id": "nvda-6", "date": "2026-02-20", "ticker": "NVDA", "side": "SELL", "quantity": "20",  "price": "160.00" }
+  ]
+}
