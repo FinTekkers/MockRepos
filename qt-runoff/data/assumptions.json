@@ -1,0 +1,20 @@
+{
+  "_about": "ASSUMPTIONS, not recorded data. Edit freely: the server reads this file on every page load. Amounts are US dollars of face (par) per calendar month.",
+  "treasuryCap": {
+    "perMonth": 0,
+    "label": "Fed Treasury redemption cap: $0 a month (runoff concluded)",
+    "basis": "Written from the model's own knowledge (to mid-2026), not looked up: the FOMC decided in October 2025 to conclude the reduction of its securities holdings on 1 December 2025. Since then all maturing Treasury principal is rolled over at auction, so the effective cap on Treasury runoff is $0 a month. Check the latest FOMC implementation note before relying on it.",
+    "overrides": {},
+    "presets": [
+      { "label": "$0: runoff concluded (from 1 Dec 2025)", "perMonth": 0 },
+      { "label": "$5B (Apr–Nov 2025)", "perMonth": 5000000000 },
+      { "label": "$25B (Jun 2024–Mar 2025)", "perMonth": 25000000000 },
+      { "label": "$30B (Jun–Aug 2022)", "perMonth": 30000000000 },
+      { "label": "$60B (Sep 2022–May 2024)", "perMonth": 60000000000 }
+    ]
+  },
+  "reinvestment": {
+    "billsShare": 0.25,
+    "basis": "ILLUSTRATIVE, not a Fed figure: the share of rolled-over principal assumed to go into bills at auction; the rest goes into coupon securities (notes and bonds)."
+  }
+}

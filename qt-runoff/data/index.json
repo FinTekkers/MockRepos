@@ -1,0 +1,73 @@
+{
+  "recordedAt": "2026-12-07T20:30:27.960Z",
+  "recordedFrom": {
+    "ledgerService": "127.0.0.1:8082"
+  },
+  "package": "@fintekkers/ledger-models@1.1.77",
+  "asOf": "2026-12-02",
+  "portfolio": "Federal Reserve SOMA Holdings",
+  "horizonMonths": 24,
+  "securitySearches": 161,
+  "positionSearch": {
+    "file": "positions.jsonl",
+    "rows": 436,
+    "chunks": [
+      436
+    ],
+    "readable": {
+      "objectType": 124,
+      "version": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "operationType": 4,
+      "positionType": 1,
+      "positionView": 1,
+      "fieldsList": [
+        53,
+        54,
+        52,
+        56
+      ],
+      "measuresList": [
+        1
+      ],
+      "filterFields": {
+        "objectType": 10,
+        "version": {
+          "major": 0,
+          "minor": 0,
+          "patch": 1
+        },
+        "filtersList": [
+          {
+            "field": 60,
+            "enumValue": 0,
+            "stringValue": "Federal Reserve SOMA Holdings",
+            "operator": 1
+          },
+          {
+            "field": 30,
+            "fieldValuePacked": {
+              "typeUrl": "type.googleapis.com/fintekkers.models.util.LocalDateProto",
+              "value": "COoPEAwYAg=="
+            },
+            "enumValue": 0,
+            "stringValue": "",
+            "operator": 4
+          }
+        ]
+      },
+      "asOf": {
+        "timestamp": {
+          "seconds": 1796255999,
+          "nanos": 0
+        },
+        "timeZone": "America/New_York"
+      }
+    },
+    "request": "CHwSAhgBUASgAQGoAQHyAQQ1NjQ4+gEBAYICewgKEgIYAaoBJAg8Mh1GZWRlcmFsIFJlc2VydmUgU09NQSBIb2xkaW5nc6ABAaoBSwgeIkQKOXR5cGUuZ29vZ2xlYXBpcy5jb20vZmludGVra2Vycy5tb2RlbHMudXRpbC5Mb2NhbERhdGVQcm90bxIHCOoPEAwYAqABBIoCGgoGCP/hwtgGEhBBbWVyaWNhL05ld19Zb3Jr",
+    "responseHeader": "CH0SAhgB"
+  }
+}
