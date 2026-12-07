@@ -1,0 +1,25 @@
+{
+  "copiedFrom": "yield-curve/data (this repo), unchanged files: securities.jsonl, prices/2026-11-25.jsonl; prices/2026-11-18.jsonl not copied",
+  "recordedAt": "2026-12-07T19:59:37.403Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "liveSecuritySearch": {
+    "TBILL": 1719,
+    "TREASURY_NOTE": 1135,
+    "TREASURY_BOND": 158
+  },
+  "dates": {
+    "2026-11-25": {
+      "file": "prices/2026-11-25.jsonl",
+      "livePrices": 991,
+      "rows": 414
+    }
+  },
+  "securities": {
+    "file": "securities.jsonl",
+    "rows": 405
+  }
+}
