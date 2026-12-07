@@ -1,0 +1,35 @@
+{
+  "recordedAt": "2026-12-07T19:59:24.521Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "priceDate": "2026-11-25",
+  "securities": {
+    "TIPS": 53,
+    "NOTE": 244,
+    "BOND": 113,
+    "CPI": 1
+  },
+  "prices": {
+    "2026-11-25": {
+      "file": "prices/fedinvest-2026-11-25.jsonl",
+      "rows": 406,
+      "liveRowsThatDay": 991
+    },
+    "CPI-U": {
+      "file": "prices/CPI-U.jsonl",
+      "securityUuid": "15983a73-00c0-5c9f-bc4e-af338e89bf0f",
+      "rows": 45,
+      "first": {
+        "asOf": "2023-01-01T13:30:00Z",
+        "price": "299.17"
+      },
+      "last": {
+        "asOf": "2026-10-01T12:30:00Z",
+        "price": "337.511"
+      }
+    }
+  }
+}

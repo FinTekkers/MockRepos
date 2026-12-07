@@ -27,6 +27,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`risk-limits/`](risk-limits/) | none (starter) | DV01 / duration / concentration limits on the 40 largest SOMA positions, warn and breach, pre-trade safeguard with an alert log; ports 5182 / 50059. Mocks Position.Search, Security.Search, Price.Search, Valuation.RunValuation (replay) |
 | [`var-calculator/`](var-calculator/) | none (starter) | Historical and parametric VaR / expected shortfall for SPY, XLK, TQQQ, BTCUSD holdings, 10-day scaling, exceptions backtest; ports 5188 / 50065. Mocks Security.Search, Price.Search |
 | [`correlation-matrix/`](correlation-matrix/) | none (starter) | Correlation heatmap and rolling 60-day correlation for SPY, XLK, TQQQ, BTCUSD, AAPL, NVDA; ports 5189 / 50066. Mocks Security.Search, Price.Search |
+| [`tips-breakeven/`](tips-breakeven/) | none (starter) | Breakeven inflation by TIPS maturity (25 Nov 2026): TIPS real yields vs interpolated nominal yields; ports 5186 / 50063. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project
