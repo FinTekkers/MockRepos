@@ -1,0 +1,67 @@
+{
+  "recordedAt": "2026-12-07T20:53:55.669Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "frns": {
+    "91282CMJ7": {
+      "uuid": "6b573546-568a-4ad0-af6e-9c8c457b7c17",
+      "productType": 5,
+      "spreadPct": "0.098"
+    },
+    "91282CMX6": {
+      "uuid": "20185413-29aa-4489-9468-2c3315828be3",
+      "productType": 5,
+      "spreadPct": "0.16"
+    },
+    "91282CNQ0": {
+      "uuid": "733bd8ee-cfee-4cd2-a109-c714aa681a87",
+      "productType": 5,
+      "spreadPct": "0.159"
+    },
+    "91282CPG0": {
+      "uuid": "fa3ebb8b-6858-47f3-9156-d019ed749a07",
+      "productType": 5,
+      "spreadPct": "0.19"
+    },
+    "91282CPX3": {
+      "uuid": "6fb1e62e-94f5-4487-ab62-464f8788eaa8",
+      "productType": 5,
+      "spreadPct": "0.099"
+    },
+    "91282CQM6": {
+      "uuid": "d3ee0b30-cb76-49f1-a86e-4a4d98fb179a",
+      "productType": 5,
+      "spreadPct": "0.103"
+    },
+    "91282CRD5": {
+      "uuid": "cbcb9759-10ac-4cae-881d-387620a41cd1",
+      "productType": 5,
+      "spreadPct": "0.05"
+    },
+    "91282CRS2": {
+      "uuid": "c2d25e30-128a-43b1-8b19-bb1030452270",
+      "productType": 5,
+      "spreadPct": "0.038"
+    }
+  },
+  "series": {
+    "UST_13W_HIGH_DISCOUNT_RATE": {
+      "identifierType": 6,
+      "productType": 36,
+      "securityUuid": "b60410d0-9617-5864-9b5f-16353874c357",
+      "file": "prices/UST_13W_HIGH_DISCOUNT_RATE.jsonl",
+      "rows": 105,
+      "first": {
+        "asOf": "2024-12-02T05:00:00Z",
+        "price": "4.400"
+      },
+      "last": {
+        "asOf": "2026-11-30T05:00:00Z",
+        "price": "4.220"
+      }
+    }
+  }
+}

@@ -50,6 +50,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`portfolio-optimizer/`](portfolio-optimizer/) | none (starter) | Long-only mean-variance: minimum-variance, max-Sharpe (SOFR risk-free) and efficient frontier for SPY, XLK, TQQQ, BTCUSD, AAPL, NVDA with weight caps; ports 5204 / 50081. Mocks Security.Search, Price.Search |
 | [`rebalancer/`](rebalancer/) | none (starter) | Drift vs target weights with absolute or relative bands, whole-share trade list, cash buffer, minimum trade, cash-flow-only mode; ports 5205 / 50082. Mocks Security.Search, Price.Search |
 | [`fx-revaluation/`](fx-revaluation/) | none (starter) | Illustrative seven-currency book revalued to USD with recorded FX spot: P&L split into local, FX and cross effects by currency and position; ports 5208 / 50085. Mocks Security.Search, Price.Search |
+| [`frn-coupons/`](frn-coupons/) | none (starter) | Treasury FRN coupons from 13-week bill auctions (money-market yield, lockout, daily accrual), past coupons and projected next coupon; ports 5209 / 50086. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project
