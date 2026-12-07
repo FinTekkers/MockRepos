@@ -1,0 +1,98 @@
+{
+  "recordedAt": "2026-12-07T20:04:58.997Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "window": {
+    "from": "2023-12-01T00:00:00Z",
+    "to": "2026-12-05T23:59:59Z"
+  },
+  "tickers": {
+    "SPY": {
+      "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+      "productType": 23,
+      "file": "prices/SPY.jsonl",
+      "rows": 755,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "442.756989"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "728.080017"
+      }
+    },
+    "XLK": {
+      "securityUuid": "fb5b5505-8882-5750-a170-30da72239b5d",
+      "productType": 23,
+      "file": "prices/XLK.jsonl",
+      "rows": 755,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "91.057373"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "160.809998"
+      }
+    },
+    "TQQQ": {
+      "securityUuid": "6da69201-6d90-5dc1-8849-ca1868d9156e",
+      "productType": 23,
+      "file": "prices/TQQQ.jsonl",
+      "rows": 755,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "21.413149"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "49.389999"
+      }
+    },
+    "BTCUSD": {
+      "securityUuid": "0e1678d0-db36-5e5b-b8f1-05c593771aa0",
+      "productType": 50,
+      "file": "prices/BTCUSD.jsonl",
+      "rows": 1101,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "38688.75"
+      },
+      "last": {
+        "asOf": "2026-12-05T00:00:00Z",
+        "price": "43018.335938"
+      }
+    },
+    "AAPL": {
+      "securityUuid": "832a616f-a9e8-5d4d-a33c-0d5e679a3834",
+      "productType": 20,
+      "file": "prices/AAPL.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "246.74852"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "345.869995"
+      }
+    },
+    "NVDA": {
+      "securityUuid": "7b6a5fc7-8b47-5294-b8ec-f069ef9ff1c9",
+      "productType": 20,
+      "file": "prices/NVDA.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "187.869919"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "138.809998"
+      }
+    }
+  }
+}
