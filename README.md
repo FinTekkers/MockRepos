@@ -39,6 +39,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`realized-vol/`](realized-vol/) | none (starter) | Rolling 20/60/120-day realized vol, EWMA (0.94) and vol cone for SPY, XLK, TQQQ, BTCUSD; ports 5195 / 50072. Mocks Security.Search, Price.Search |
 | [`repo-calculator/`](repo-calculator/) | none (starter) | REST API: repo/reverse repo quotes (haircut or margin ratio, ACT/360, open repo re-rating, manufactured coupons) and mark-to-market margin calls; port 5198. No gRPC |
 | [`collateral-margin/`](collateral-margin/) | none (starter) | Treasury collateral pools with maturity-bucket haircuts vs counterparty exposure: threshold, minimum transfer, rounding, calls and returns across two dates; ports 5199 / 50076. Mocks Security.Search, Price.Search |
+| [`cash-ladder/`](cash-ladder/) | none (starter) | SOMA coupon and principal cash flows projected monthly for 10 years (TIPS at current indexed principal, FRN interest excluded); ports 5196 / 50073. Mocks Position.Search, Security.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project
