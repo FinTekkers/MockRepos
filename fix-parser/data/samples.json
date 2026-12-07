@@ -1,0 +1,114 @@
+{
+  "synthetic": true,
+  "label": "SYNTHETIC sample FIX 4.4 messages: made-up parties (SYNTH-BROKER, FT-DEMO), ids, symbols (DEMO, SYNTH0001) and prices. Not real orders or market data. Each carries Text(58) 'SYNTHETIC SAMPLE'.",
+  "fixVersion": "FIX.4.4",
+  "note": "Messages with the SOH delimiter are stored with \\u0001 escapes.",
+  "samples": [
+    {
+      "name": "new-order-single-limit",
+      "description": "NewOrderSingle: buy 500 DEMO, limit 100.05, day order ('|' delimiter)",
+      "expect": {
+        "valid": true
+      },
+      "message": "8=FIX.4.4|9=195|35=D|49=SYNTH-BROKER|56=FT-DEMO|34=101|52=20261207-14:30:00.000|11=ORD-1001|1=SYNTH-ACCT-1|55=DEMO|54=1|60=20261207-14:30:00.000|38=500|40=2|44=100.05|59=0|58=SYNTHETIC SAMPLE - not a real order|10=162|"
+    },
+    {
+      "name": "new-order-single-market-soh",
+      "description": "NewOrderSingle: sell 300 DEMO at market (SOH delimiter, as on the wire)",
+      "expect": {
+        "valid": true
+      },
+      "message": "8=FIX.4.4\u00019=165\u000135=D\u000149=SYNTH-BROKER\u000156=FT-DEMO\u000134=102\u000152=20261207-14:30:00.000\u000111=ORD-1002\u000155=DEMO\u000154=2\u000160=20261207-14:30:05.000\u000138=300\u000140=1\u000158=SYNTHETIC SAMPLE - not a real order\u000110=083\u0001"
+    },
+    {
+      "name": "execution-report-partial-fill",
+      "description": "ExecutionReport: partial fill, 200 of 500 DEMO @ 100.04, with commission and venue",
+      "expect": {
+        "valid": true,
+        "converts": true
+      },
+      "message": "8=FIX.4.4|9=322|35=8|49=SYNTH-BROKER|56=FT-DEMO|34=201|52=20261207-14:30:00.000|37=SYN-ORD-77|11=ORD-1001|17=SYN-EXEC-1|150=F|39=1|1=SYNTH-ACCT-1|55=DEMO|54=1|38=500|40=2|44=100.05|32=200|31=100.04|30=XSYN|151=300|14=200|6=100.04|75=20261207|64=20261208|60=20261207-14:30:01.250|15=USD|12=1.50|13=3|58=SYNTHETIC SAMPLE - not a real order|10=181|"
+    },
+    {
+      "name": "execution-report-bond-fill",
+      "description": "ExecutionReport: full fill, sell 1,000,000 face of a made-up note (SecurityID SYNTH0001, CUSIP source) @ 99.84375 percent of par",
+      "expect": {
+        "valid": true,
+        "converts": true
+      },
+      "message": "8=FIX.4.4|9=313|35=8|49=SYNTH-BROKER|56=FT-DEMO|34=202|52=20261207-14:30:00.000|37=SYN-ORD-88|11=ORD-2001|17=SYN-EXEC-9|150=F|39=2|55=[N/A]|48=SYNTH0001|22=1|167=TNOTE|54=2|38=1000000|32=1000000|31=99.84375|423=1|151=0|14=1000000|6=99.84375|75=20261207|64=20261208|60=20261207-15:02:10.000|58=SYNTHETIC SAMPLE - not a real order|10=048|"
+    },
+    {
+      "name": "execution-report-new",
+      "description": "ExecutionReport: order acknowledged (ExecType 0 New); valid, but not a fill",
+      "expect": {
+        "valid": true,
+        "converts": false
+      },
+      "message": "8=FIX.4.4|9=216|35=8|49=SYNTH-BROKER|56=FT-DEMO|34=203|52=20261207-14:30:00.000|37=SYN-ORD-77|11=ORD-1001|17=SYN-EXEC-0|150=0|39=0|55=DEMO|54=1|38=500|151=500|14=0|6=0|60=20261207-14:30:00.100|58=SYNTHETIC SAMPLE - not a real order|10=204|"
+    },
+    {
+      "name": "execution-report-short-sale",
+      "description": "ExecutionReport: a short-sale fill (Side 5); valid, but Side 5 has no TransactionTypeProto",
+      "expect": {
+        "valid": true,
+        "converts": false
+      },
+      "message": "8=FIX.4.4|9=231|35=8|49=SYNTH-BROKER|56=FT-DEMO|34=204|52=20261207-14:30:00.000|37=SYN-ORD-99|11=ORD-3001|17=SYN-EXEC-5|150=F|39=2|55=DEMO|54=5|32=100|31=100.10|151=0|14=100|6=100.10|60=20261207-14:40:00.000|58=SYNTHETIC SAMPLE - not a real order|10=149|"
+    },
+    {
+      "name": "order-cancel-request",
+      "description": "OrderCancelRequest: cancel ORD-1001",
+      "expect": {
+        "valid": true
+      },
+      "message": "8=FIX.4.4|9=172|35=F|49=SYNTH-BROKER|56=FT-DEMO|34=103|52=20261207-14:30:00.000|41=ORD-1001|11=ORD-1003|55=DEMO|54=1|60=20261207-14:31:00.000|38=500|58=SYNTHETIC SAMPLE - not a real order|10=246|"
+    },
+    {
+      "name": "bad-checksum",
+      "description": "The limit order with a wrong CheckSum(10)",
+      "expect": {
+        "valid": false,
+        "errors": [
+          "CHECKSUM"
+        ]
+      },
+      "message": "8=FIX.4.4|9=195|35=D|49=SYNTH-BROKER|56=FT-DEMO|34=101|52=20261207-14:30:00.000|11=ORD-1001|1=SYNTH-ACCT-1|55=DEMO|54=1|60=20261207-14:30:00.000|38=500|40=2|44=100.05|59=0|58=SYNTHETIC SAMPLE - not a real order|10=000|"
+    },
+    {
+      "name": "bad-body-length",
+      "description": "The cancel request with BodyLength(9) 3 too high",
+      "expect": {
+        "valid": false,
+        "errors": [
+          "BODY_LENGTH"
+        ]
+      },
+      "message": "8=FIX.4.4|9=175|35=F|49=SYNTH-BROKER|56=FT-DEMO|34=103|52=20261207-14:30:00.000|41=ORD-1001|11=ORD-1003|55=DEMO|54=1|60=20261207-14:31:00.000|38=500|58=SYNTHETIC SAMPLE - not a real order|10=249|"
+    },
+    {
+      "name": "missing-required-tags",
+      "description": "ExecutionReport without OrdStatus(39), LeavesQty(151) or LastPx(31) on a trade",
+      "expect": {
+        "valid": false,
+        "errors": [
+          "MISSING_TAG",
+          "MISSING_TAG",
+          "CONDITIONAL_TAG"
+        ]
+      },
+      "message": "8=FIX.4.4|9=173|35=8|49=SYNTH-BROKER|56=FT-DEMO|34=205|52=20261207-14:30:00.000|37=SYN-ORD-77|17=SYN-EXEC-2|150=F|55=DEMO|54=1|32=100|14=100|6=100.04|58=SYNTHETIC SAMPLE - not a real order|10=186|"
+    },
+    {
+      "name": "limit-without-price",
+      "description": "NewOrderSingle with OrdType 2 (Limit) but no Price(44)",
+      "expect": {
+        "valid": false,
+        "errors": [
+          "CONDITIONAL_TAG"
+        ]
+      },
+      "message": "8=FIX.4.4|9=165|35=D|49=SYNTH-BROKER|56=FT-DEMO|34=104|52=20261207-14:30:00.000|11=ORD-1004|55=DEMO|54=1|60=20261207-14:32:00.000|38=100|40=2|58=SYNTHETIC SAMPLE - not a real order|10=082|"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "fintekkers-fix-parser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter project: a FIX 4.4 tag=value parser and validator (BodyLength, CheckSum, required tags for D, 8 and F) that converts an ExecutionReport fill into a FinTekkers TransactionProto, behind a small offline REST API.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "test": "vitest run",
+    "test:offline": "sh scripts/test-offline.sh",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "samples": "tsx scripts/write-samples.ts"
+  },
+  "dependencies": {
+    "@fintekkers/ledger-models": "1.1.77"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0",
+    "vitest": "^2.0.0"
+  }
+}
