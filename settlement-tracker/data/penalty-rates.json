@@ -1,0 +1,8 @@
+{
+  "about": "ILLUSTRATIVE daily penalty rates, in basis points of the settlement value per business day of fail. Shaped like the EU CSDR settlement-discipline table (sovereign bonds lowest, corporate bonds higher, liquid shares highest) but NOT current regulatory rates, and US trades are not subject to CSDR. For a rough sense of scale only.",
+  "bpPerDay": {
+    "GOVT_BOND": 0.1,
+    "CORP_BOND": 0.2,
+    "EQUITY": 1.0
+  }
+}
