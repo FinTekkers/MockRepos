@@ -1,0 +1,26 @@
+{
+  "_note": "SYNTHETIC, ILLUSTRATIVE PORTFOLIO. The holdings, trades and external cash flows were made up for this starter project; they are not anyone's real account. Only the daily closes (data/prices/, recorded from FinTekkers' price service) are real recorded data. Trades are priced at that day's recorded close; cash earns nothing.",
+  "name": "Illustrative tech portfolio (synthetic)",
+  "currency": "USD",
+  "inception": "2025-10-13",
+  "benchmark": "SPY",
+  "flows": [
+    { "date": "2025-10-13", "amount": 100000, "note": "initial deposit" },
+    { "date": "2026-01-15", "amount": 25000, "note": "deposit" },
+    { "date": "2026-04-01", "amount": -15000, "note": "withdrawal" },
+    { "date": "2026-07-01", "amount": 20000, "note": "deposit" },
+    { "date": "2026-10-01", "amount": -10000, "note": "withdrawal" }
+  ],
+  "trades": [
+    { "date": "2025-10-13", "ticker": "AAPL", "quantity": 100 },
+    { "date": "2025-10-13", "ticker": "MSFT", "quantity": 50 },
+    { "date": "2025-10-13", "ticker": "NVDA", "quantity": 100 },
+    { "date": "2025-10-13", "ticker": "XLK", "quantity": 200 },
+    { "date": "2026-01-15", "ticker": "XLK", "quantity": 100 },
+    { "date": "2026-01-15", "ticker": "NVDA", "quantity": 50 },
+    { "date": "2026-04-01", "ticker": "MSFT", "quantity": -35 },
+    { "date": "2026-07-01", "ticker": "AAPL", "quantity": 40 },
+    { "date": "2026-07-01", "ticker": "MSFT", "quantity": 20 },
+    { "date": "2026-10-01", "ticker": "NVDA", "quantity": -45 }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "recordedAt": "2026-12-07T20:06:16.866Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "window": {
+    "from": "2025-10-13",
+    "to": "2026-12-05"
+  },
+  "series": {
+    "AAPL": {
+      "securityUuid": "832a616f-a9e8-5d4d-a33c-0d5e679a3834",
+      "file": "prices/AAPL.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "246.74852"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "345.869995"
+      }
+    },
+    "MSFT": {
+      "securityUuid": "9ee0bf55-664b-502e-8dc9-ff6c9908e13c",
+      "file": "prices/MSFT.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "509.855072"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "450.0"
+      }
+    },
+    "NVDA": {
+      "securityUuid": "7b6a5fc7-8b47-5294-b8ec-f069ef9ff1c9",
+      "file": "prices/NVDA.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "187.869919"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "138.809998"
+      }
+    },
+    "XLK": {
+      "securityUuid": "fb5b5505-8882-5750-a170-30da72239b5d",
+      "file": "prices/XLK.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "141.857376"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "160.809998"
+      }
+    },
+    "SPY": {
+      "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+      "file": "prices/SPY.jsonl",
+      "rows": 289,
+      "first": {
+        "asOf": "2025-10-13T00:00:00Z",
+        "price": "655.963013"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "728.080017"
+      }
+    }
+  }
+}
