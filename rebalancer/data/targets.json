@@ -1,0 +1,7 @@
+{
+  "_note": "ILLUSTRATIVE TARGETS AND SETTINGS for the synthetic account in account.json. Weights are fractions of the invested part of the account and must sum to 1; cashBuffer is the fraction of the whole account kept in cash. The page's controls start from these values.",
+  "targets": { "SPY": 0.4, "XLK": 0.2, "AAPL": 0.15, "MSFT": 0.15, "NVDA": 0.1 },
+  "band": { "kind": "relative", "value": 0.25 },
+  "cashBuffer": 0.01,
+  "minTrade": 500
+}

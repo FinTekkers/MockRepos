@@ -1,0 +1,13 @@
+{
+  "_note": "ILLUSTRATIVE ACCOUNT, NOT REAL. The holdings and cash were made up for this starter project; they are not anyone's account. The share counts are what $250,000 split 40/20/15/15/10 across SPY/XLK/AAPL/MSFT/NVDA bought at the recorded 13 Oct 2025 closes (whole shares, $894.68 left over), plus an illustrative $15,000 deposit not yet invested. Only the closes (data/prices/, recorded from FinTekkers' price service) are real recorded data.",
+  "name": "Illustrative account (synthetic)",
+  "currency": "USD",
+  "holdings": [
+    { "ticker": "SPY", "quantity": 152 },
+    { "ticker": "XLK", "quantity": 352 },
+    { "ticker": "AAPL", "quantity": 151 },
+    { "ticker": "MSFT", "quantity": 73 },
+    { "ticker": "NVDA", "quantity": 133 }
+  ],
+  "cash": 15894.68
+}
