@@ -1,0 +1,18 @@
+{
+  "vendor": "Vendor B",
+  "synthetic": true,
+  "note": "SYNTHETIC SAMPLE: Vendor B last/close file. An invented format with invented prices, for the normaliser's examples and tests. Not market data.",
+  "asOf": "2026-12-04T21:30:00Z",
+  "timeZone": "America/New_York",
+  "quotes": [
+    { "ticker": "SPY", "close": "728.08", "last": "728.10", "timestamp": "2026-12-04T16:00:00-05:00" },
+    { "isin": "US0378331005", "last": "240.12", "timestamp": "2026-12-04T15:45:00" },
+    { "ticker": "EUR/USD", "close": 1.1655, "timestamp": "2026-12-04T22:00:00Z" },
+    { "ticker": "BTCUSD", "last": "42100.00", "timestamp": "2026-12-02T23:59:59Z" },
+    { "cusip": "91282CJN2", "close": "99.21875", "venue": "OTC", "timestamp": "2026-12-04T16:00:00-05:00" },
+    { "ticker": "GLD", "close": "390.10", "timestamp": "2026-12-04T16:00:00-05:00" },
+    { "ticker": "SPY", "timestamp": "2026-12-04T16:00:00-05:00" },
+    { "ticker": "SPY", "isin": "US78462F1030", "close": "728.08", "timestamp": "2026-12-04T16:00:00-05:00" },
+    { "ticker": "SPY", "close": "728.08", "timestamp": "2026-03-08T02:30:00" }
+  ]
+}

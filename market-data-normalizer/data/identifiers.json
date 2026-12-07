@@ -1,0 +1,13 @@
+{
+  "note": "Identifier map for the normaliser. CUSIPs and tickers are as FinTekkers holds them; fintekkersUuid values are the FinTekkers security uuids recorded on 7 Dec 2026 (price-validation/data/index.json in this repo). ISINs are US + CUSIP + the ISIN check digit. AAPL has no uuid here on purpose, to show a mapped security without one. Reference data, not prices.",
+  "securities": [
+    { "name": "T-bill 21 Jan 2027 (52-week)", "cusip": "912797TM9", "isin": "US912797TM97", "ticker": null, "assetClass": "Treasury bill", "priceType": "PERCENTAGE", "fintekkersUuid": "01970ad3-4176-4ce9-a5f4-b13758879d5f" },
+    { "name": "T-note 4.375% 30 Nov 2028", "cusip": "91282CJN2", "isin": "US91282CJN20", "ticker": null, "assetClass": "Treasury note", "priceType": "PERCENTAGE", "fintekkersUuid": "3dfa1140-cbbd-451f-b7f9-796f10d0abff" },
+    { "name": "T-note 4% 15 Nov 2035", "cusip": "91282CPJ4", "isin": "US91282CPJ44", "ticker": null, "assetClass": "Treasury note", "priceType": "PERCENTAGE", "fintekkersUuid": "238013dc-d679-4a54-ab6d-e06f8f05d202" },
+    { "name": "T-bond 4.625% 15 Nov 2055", "cusip": "912810UP1", "isin": "US912810UP11", "ticker": null, "assetClass": "Treasury bond", "priceType": "PERCENTAGE", "fintekkersUuid": "e1c962b6-db4a-4627-9d4c-bc70cf9a5f53" },
+    { "name": "SPDR S&P 500 ETF Trust", "cusip": "78462F103", "isin": "US78462F1030", "ticker": "SPY", "assetClass": "ETF", "priceType": "ABSOLUTE", "fintekkersUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e" },
+    { "name": "Apple Inc.", "cusip": "037833100", "isin": "US0378331005", "ticker": "AAPL", "assetClass": "Equity", "priceType": "ABSOLUTE", "fintekkersUuid": null },
+    { "name": "Bitcoin / US dollar", "cusip": null, "isin": null, "ticker": "BTCUSD", "assetClass": "Cryptocurrency", "priceType": "ABSOLUTE", "fintekkersUuid": "0e1678d0-db36-5e5b-b8f1-05c593771aa0" },
+    { "name": "EUR/USD spot", "cusip": null, "isin": null, "ticker": "EUR/USD", "assetClass": "FX", "priceType": "ABSOLUTE", "fintekkersUuid": "ba10bc1f-ff83-5327-b5fe-fc9095f9571c" }
+  ]
+}
