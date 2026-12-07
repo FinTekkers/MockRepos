@@ -1,0 +1,13 @@
+{
+  "about": "The blotter's universe and its portfolio search. scripts/record.ts records one Security.Search per entry, one Price.Search (latest price at or before priceAsOf) per entry, and one Portfolio.Search by portfolioNameFilter. The web app looks up each entry with the same requests. priceAsOf: Treasuries 25 Nov 2026 (FedInvest end-of-day prices stop after that), ETFs 4 Dec 2026 (the last close recorded), EUR/USD the latest close (the FX series ends 9 Oct 2026).",
+  "portfolioNameFilter": "Test Portfolio",
+  "securities": [
+    { "identifier": "91282CRU7", "type": "CUSIP", "priceAsOf": "2026-11-25T23:59:59-05:00" },
+    { "identifier": "91282CRT0", "type": "CUSIP", "priceAsOf": "2026-11-25T23:59:59-05:00" },
+    { "identifier": "91282CRX1", "type": "CUSIP", "priceAsOf": "2026-11-25T23:59:59-05:00" },
+    { "identifier": "912810UY2", "type": "CUSIP", "priceAsOf": "2026-11-25T23:59:59-05:00" },
+    { "identifier": "SPY", "type": "EXCH_TICKER", "priceAsOf": "2026-12-04T23:59:59-05:00" },
+    { "identifier": "XLK", "type": "EXCH_TICKER", "priceAsOf": "2026-12-04T23:59:59-05:00" },
+    { "identifier": "EUR/USD", "type": "EXCH_TICKER", "priceAsOf": "2026-12-04T23:59:59-05:00" }
+  ]
+}

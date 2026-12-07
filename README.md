@@ -43,6 +43,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`qt-runoff/`](qt-runoff/) | none (starter) | SOMA Treasury runoff vs editable monthly caps with reinvestment split into bills and coupons, 24-month holdings path; ports 5197 / 50074. Mocks Position.Search, Security.Search |
 | [`price-validation/`](price-validation/) | none (starter) | Price data-quality checks (stale, missing days, zero, spikes, bid/ask, duplicates, whole-source outage) on recorded Treasury, SPY, BTC and FX series, incl. a synthetic replay of the 27 Nov 2026 FedInvest outage; ports 5202 / 50079. Mocks Security.Search, Price.Search |
 | [`market-data-normalizer/`](market-data-normalizer/) | none (starter) | REST API: three synthetic vendor quote formats (CSV bid/ask, JSON last/close, fixed-width 32nds) normalised to PriceProto with identifier mapping, UTC times and stale flags; port 5203. No gRPC |
+| [`trade-blotter/`](trade-blotter/) | none (starter) | Trade entry with validation and T+1/T+2 settle defaults, booked into an in-memory mock ledger; blotter and derived positions; ports 5200 / 50077. Mocks Transaction.CreateOrUpdate/Search, Position.Search, Security.Search, Price.Search, Portfolio.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

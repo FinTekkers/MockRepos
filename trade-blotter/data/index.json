@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-07T20:22:22.134Z",
+  "recordedFrom": {
+    "ledgerService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "files": {
+    "securities.jsonl": 7,
+    "prices.jsonl": 7,
+    "portfolios.jsonl": 1
+  },
+  "portfolioNameFilter": "Test Portfolio"
+}

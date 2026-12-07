@@ -1,0 +1,112 @@
+/* Shared card and table styles, copied from risk-limits/web/src/lib/styles/risk.css
+   (after soma/'s SomaPositions: white card, 12px radius, mono table body).
+   Status colours: ok green, error red. */
+.ft-free {
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+  --breach: #b91c1c;
+  --breach-bg: #fef2f2;
+}
+.ft-free .card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.ft-free .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--line);
+}
+.ft-free .card-top h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 18px;
+}
+.ft-free .as-of,
+.ft-free .note {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+.ft-free .table-scroll {
+  overflow-x: auto;
+}
+.ft-free table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.ft-free thead tr {
+  background: #f8f9fb;
+  text-align: left;
+}
+.ft-free th {
+  padding: 12px 16px;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 13px;
+}
+.ft-free tbody {
+  font-family: var(--mono);
+}
+.ft-free tbody tr {
+  border-top: 1px solid #eef0f3;
+}
+.ft-free td {
+  padding: 12px 16px;
+}
+.ft-free th:first-child,
+.ft-free td:first-child {
+  padding-left: 22px;
+}
+.ft-free th:last-child,
+.ft-free td:last-child {
+  padding-right: 22px;
+}
+.ft-free .num {
+  text-align: right;
+}
+.ft-free .muted {
+  color: var(--muted);
+}
+.ft-free tr.breach {
+  background: var(--breach-bg);
+}
+.ft-free tr.warn {
+  background: var(--warn-bg);
+}
+.ft-free .badge {
+  display: inline-block;
+  min-width: 56px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  font-family: var(--sans);
+}
+.ft-free .badge.OK {
+  color: var(--ok);
+  background: var(--ok-bg);
+}
+.ft-free .badge.WARN {
+  color: var(--warn);
+  background: #fef3c7;
+}
+.ft-free .badge.BREACH {
+  color: #ffffff;
+  background: var(--breach);
+}
+.ft-free .unavailable {
+  margin: 0;
+  padding: 18px 22px;
+  font-size: 15px;
+  color: var(--muted);
+}
