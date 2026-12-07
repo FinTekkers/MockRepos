@@ -32,6 +32,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`tax-lots/`](tax-lots/) | none (starter) | REST API: FIFO/LIFO/HIFO/specific-lot/average-cost relief, short vs long-term gains, open lots, wash-sale flag (synthetic trades); port 5190. No gRPC |
 | [`portfolio-performance/`](portfolio-performance/) | none (starter) | Time-weighted (daily linked) and money-weighted (XIRR) returns, MTD/QTD/YTD vs SPY, synthetic portfolio on recorded closes; ports 5191 / 50068. Mocks Security.Search, Price.Search |
 | [`yield-curve/`](yield-curve/) | none (starter) | Treasury curve from FedInvest prices (25 Nov vs 18 Nov 2026): yields, bootstrapped zero, par and 1y-forward curves, week change in bp; ports 5184 / 50061. Mocks Security.Search, Price.Search |
+| [`sofr-compounding/`](sofr-compounding/) | none (starter) | SOFR compounded in arrears (plain, lookback, observation shift), 30/90/180-day averages, SOFR Index; ports 5185 / 50062. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

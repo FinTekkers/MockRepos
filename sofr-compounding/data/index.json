@@ -1,0 +1,24 @@
+{
+  "recordedAt": "2026-12-07T20:11:18.396Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "series": {
+    "SOFR": {
+      "identifierType": 6,
+      "securityUuid": "4d19d1ba-1cdf-516f-9d80-a9bb445dd1d8",
+      "file": "prices/SOFR.jsonl",
+      "rows": 501,
+      "first": {
+        "asOf": "2024-12-02T05:00:00Z",
+        "price": "4.64"
+      },
+      "last": {
+        "asOf": "2026-12-04T05:00:00Z",
+        "price": "3.91"
+      }
+    }
+  }
+}
