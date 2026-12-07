@@ -1,0 +1,64 @@
+{
+  "note": "Sample loans. FinTekkers (ledger-models) has no loan or mortgage model yet, so loan terms live here as plain JSON. Rates are annual decimal fractions (0.0625 = 6.25%); amounts are decimal strings. Escrow (taxes, insurance) is ignored.",
+  "loans": [
+    {
+      "id": "mortgage-30y-fixed",
+      "name": "30-year fixed mortgage, $400,000 at 6.25%",
+      "kind": "mortgage",
+      "principal": "400000.00",
+      "annualRate": "0.0625",
+      "frequency": "monthly",
+      "termPeriods": 360,
+      "fundingDate": "2026-01-15",
+      "firstPaymentDate": "2026-02-15",
+      "amortization": "level",
+      "dayCount": "THIRTY_360_US",
+      "notes": "Interest each month is balance x 6.25% / 12. Payoff interest accrues 30/360 from the last payment date."
+    },
+    {
+      "id": "mortgage-15y-fixed",
+      "name": "15-year fixed mortgage, $300,000 at 5.50%",
+      "kind": "mortgage",
+      "principal": "300000.00",
+      "annualRate": "0.055",
+      "frequency": "monthly",
+      "termPeriods": 180,
+      "fundingDate": "2026-06-01",
+      "firstPaymentDate": "2026-07-01",
+      "amortization": "level",
+      "dayCount": "THIRTY_360_US"
+    },
+    {
+      "id": "personal-5y",
+      "name": "5-year personal loan, $25,000 at 8.99%",
+      "kind": "private",
+      "principal": "25000.00",
+      "annualRate": "0.0899",
+      "frequency": "monthly",
+      "termPeriods": 60,
+      "fundingDate": "2026-03-10",
+      "firstPaymentDate": "2026-04-10",
+      "amortization": "level",
+      "dayCount": "ACT_365_FIXED",
+      "notes": "Simple-interest loan: level payment from 8.99% / 12, but each month's interest is balance x 8.99% x actual days / 365, so the last payment absorbs the difference."
+    },
+    {
+      "id": "bridge-3y-balloon",
+      "name": "3-year interest-only bridge loan, $250,000 at 9.50%, balloon at maturity",
+      "kind": "private",
+      "principal": "250000.00",
+      "annualRate": "0.095",
+      "frequency": "quarterly",
+      "termPeriods": 12,
+      "fundingDate": "2026-02-15",
+      "firstPaymentDate": "2026-05-15",
+      "amortization": "interest-only",
+      "dayCount": "ACT_360",
+      "prepaymentFee": [
+        { "withinMonths": 12, "rate": "0.02" },
+        { "withinMonths": 24, "rate": "0.01" }
+      ],
+      "notes": "Quarterly interest, actual days / 360; full principal due with the 12th payment. Prepayment fee: 2% of principal prepaid in the first year, 1% in the second, none after."
+    }
+  ]
+}
