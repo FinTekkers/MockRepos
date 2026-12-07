@@ -1,0 +1,21 @@
+{
+  "illustrative": true,
+  "note": "ILLUSTRATIVE BOOK, NOT A REAL PORTFOLIO. Hand-picked holdings in seven currencies so the revaluation maths has something to work on. Security names are generic placeholders, not real instruments; their local prices are synthetic (data/local-prices.json). Quantities are held constant: no trades.",
+  "baseCurrency": "USD",
+  "positions": [
+    { "id": "USD-CASH", "name": "USD cash", "currency": "USD", "kind": "cash", "quantity": 250000 },
+    { "id": "US-EQ", "name": "US equity fund (illustrative)", "currency": "USD", "kind": "security", "quantity": 1000 },
+    { "id": "EUR-CASH", "name": "EUR cash", "currency": "EUR", "kind": "cash", "quantity": 100000 },
+    { "id": "EUR-BOND", "name": "EUR government bond (illustrative), per 100 nominal", "currency": "EUR", "kind": "security", "quantity": 5000 },
+    { "id": "GBP-CASH", "name": "GBP cash", "currency": "GBP", "kind": "cash", "quantity": 50000 },
+    { "id": "GBP-EQ", "name": "UK equity (illustrative)", "currency": "GBP", "kind": "security", "quantity": 20000 },
+    { "id": "JPY-CASH", "name": "JPY cash", "currency": "JPY", "kind": "cash", "quantity": 20000000 },
+    { "id": "JPY-EQ", "name": "Japan equity (illustrative)", "currency": "JPY", "kind": "security", "quantity": 3000 },
+    { "id": "CHF-CASH", "name": "CHF cash", "currency": "CHF", "kind": "cash", "quantity": 30000 },
+    { "id": "CHF-EQ", "name": "Swiss equity (illustrative)", "currency": "CHF", "kind": "security", "quantity": 500 },
+    { "id": "CAD-CASH", "name": "CAD cash", "currency": "CAD", "kind": "cash", "quantity": 40000 },
+    { "id": "CAD-BOND", "name": "CAD government bond (illustrative), per 100 nominal", "currency": "CAD", "kind": "security", "quantity": 2000 },
+    { "id": "AUD-CASH", "name": "AUD cash", "currency": "AUD", "kind": "cash", "quantity": 60000 },
+    { "id": "AUD-EQ", "name": "Australia equity (illustrative)", "currency": "AUD", "kind": "security", "quantity": 4000 }
+  ]
+}

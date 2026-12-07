@@ -1,0 +1,98 @@
+{
+  "copiedFrom": {
+    "project": "fx-forwards/data",
+    "note": "Copied unchanged from MockRepos fx-forwards/data (securities.jsonl minus the SOFR line, and the six prices/<PAIR>.jsonl files). This project keeps its own copy."
+  },
+  "recordedAt": "2026-12-07T19:39:29.004Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "series": {
+    "EUR/USD": {
+      "identifierType": 1,
+      "securityUuid": "ba10bc1f-ff83-5327-b5fe-fc9095f9571c",
+      "file": "prices/EUR-USD.jsonl",
+      "rows": 249,
+      "first": {
+        "asOf": "2025-10-14T00:00:00Z",
+        "price": "1.1608"
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "1.1193"
+      }
+    },
+    "GBP/USD": {
+      "identifierType": 1,
+      "securityUuid": "b5faad47-e81c-5edd-a29f-6c155040f05e",
+      "file": "prices/GBP-USD.jsonl",
+      "rows": 249,
+      "first": {
+        "asOf": "2025-10-14T00:00:00Z",
+        "price": "1.3321"
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "1.3229"
+      }
+    },
+    "USD/JPY": {
+      "identifierType": 1,
+      "securityUuid": "68fd04eb-661f-529b-a075-681d0776509b",
+      "file": "prices/USD-JPY.jsonl",
+      "rows": 249,
+      "first": {
+        "asOf": "2025-10-14T00:00:00Z",
+        "price": "151.77"
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "158.34"
+      }
+    },
+    "USD/CHF": {
+      "identifierType": 1,
+      "securityUuid": "6af02a49-6edf-50e5-aeeb-2e68b05ac6e7",
+      "file": "prices/USD-CHF.jsonl",
+      "rows": 249,
+      "first": {
+        "asOf": "2025-10-14T00:00:00Z",
+        "price": "0.801"
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "0.8308"
+      }
+    },
+    "USD/CAD": {
+      "identifierType": 1,
+      "securityUuid": "219bc908-51d0-5849-a984-bf7d9ffed34e",
+      "file": "prices/USD-CAD.jsonl",
+      "rows": 249,
+      "first": {
+        "asOf": "2025-10-14T00:00:00Z",
+        "price": "1.4041"
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "1.4269"
+      }
+    },
+    "AUD/USD": {
+      "identifierType": 1,
+      "securityUuid": "f563ede4-1f36-557a-8172-2e9252c6b3ae",
+      "file": "prices/AUD-USD.jsonl",
+      "rows": 249,
+      "first": {
+        "asOf": "2025-10-14T00:00:00Z",
+        "price": "0.6492"
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "0.6979"
+      }
+    }
+  }
+}
