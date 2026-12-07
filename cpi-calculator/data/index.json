@@ -1,0 +1,24 @@
+{
+  "recordedAt": "2026-12-07T20:08:55.709Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "series": {
+    "CUUR0000SA0": {
+      "identifierType": 6,
+      "securityUuid": "15983a73-00c0-5c9f-bc4e-af338e89bf0f",
+      "file": "prices/CPI-U.jsonl",
+      "rows": 1365,
+      "first": {
+        "asOf": "1913-01-01T13:30:00Z",
+        "price": "9.8"
+      },
+      "last": {
+        "asOf": "2026-10-01T12:30:00Z",
+        "price": "337.511"
+      }
+    }
+  }
+}
