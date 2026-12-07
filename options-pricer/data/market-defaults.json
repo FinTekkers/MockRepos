@@ -1,0 +1,24 @@
+{
+  "note": "Default inputs for the pricer, copied (lines verbatim) from recorded FinTekkers data in two other MockRepos projects on 7 Dec 2026. Only the spot and the rate are market data; volatility, strike, expiry and dividend yield on the page are user inputs with illustrative defaults.",
+  "spot": {
+    "ticker": "SPY",
+    "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+    "source": "MockRepos var-calculator/data/prices/SPY.jsonl, last line (recorded from FinTekkers price-service on 2026-12-07T19:57:54.540Z)",
+    "line": {
+      "asOf": "2026-12-04T00:00:00Z",
+      "price": "728.080017",
+      "proto": "CAsSAhgBKhIKEIRrN+Vhw1ijjOfcddwOw2wyDQoGCICFyNgGEgNVVENCDQoGCICFyNgGEgNVVENSCFoEK2WekWAGWhwIDBICGAEqEgoQPBZ2abytU4q8bbfmXlshXjgBYAE="
+    }
+  },
+  "rate": {
+    "series": "SOFR",
+    "securityUuid": "4d19d1ba-1cdf-516f-9d80-a9bb445dd1d8",
+    "unit": "percent a year, ACT/360 simple (overnight fixing)",
+    "source": "MockRepos fx-forwards/data/prices/SOFR.jsonl, last line (recorded from FinTekkers price-service on 2026-12-07T19:39:29.004Z)",
+    "line": {
+      "asOf": "2026-12-04T05:00:00Z",
+      "price": "3.91",
+      "proto": "CAsSAhgBKhIKENDc4huIEFmjgXtx1qS+GgEyGgoGCNCRydgGEhBBbWVyaWNhL05ld19Zb3JrQhoKBgjQkcnYBhIQQW1lcmljYS9OZXdfWW9ya1IGWgIBh2ACWhwIDBICGAEqEgoQTRnRuhzfUW+dgKm7RF3R2DgBYAU="
+    }
+  }
+}

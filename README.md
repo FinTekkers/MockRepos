@@ -35,6 +35,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`sofr-compounding/`](sofr-compounding/) | none (starter) | SOFR compounded in arrears (plain, lookback, observation shift), 30/90/180-day averages, SOFR Index; ports 5185 / 50062. Mocks Security.Search, Price.Search |
 | [`order-book/`](order-book/) | none (starter) | Price-time priority limit order book: limit/market orders, partial fills, cancel/replace, depth ladder and trade tape on a synthetic stream; port 5192. No gRPC |
 | [`fix-parser/`](fix-parser/) | none (starter) | REST API: FIX 4.4 parse/validate (BodyLength, CheckSum, required tags for D/8/F) and ExecutionReport fill to TransactionProto; port 5193. No gRPC |
+| [`options-pricer/`](options-pricer/) | none (starter) | Black-Scholes-Merton call/put with greeks, implied-vol solver, put-call parity and strategy payoff charts (SPY spot, SOFR defaults); port 5194. No gRPC |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project
