@@ -45,6 +45,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`market-data-normalizer/`](market-data-normalizer/) | none (starter) | REST API: three synthetic vendor quote formats (CSV bid/ask, JSON last/close, fixed-width 32nds) normalised to PriceProto with identifier mapping, UTC times and stale flags; port 5203. No gRPC |
 | [`trade-blotter/`](trade-blotter/) | none (starter) | Trade entry with validation and T+1/T+2 settle defaults, booked into an in-memory mock ledger; blotter and derived positions; ports 5200 / 50077. Mocks Transaction.CreateOrUpdate/Search, Position.Search, Security.Search, Price.Search, Portfolio.Search |
 | [`settlement-tracker/`](settlement-tracker/) | none (starter) | Synthetic trade settlement statuses on a US business-day calendar, fails ageing buckets and illustrative penalty estimates; port 5201. No gRPC |
+| [`etf-lookthrough/`](etf-lookthrough/) | none (starter) | Look-through exposure of an account holding SPY plus AAPL, MSFT, NVDA via SSGA SPY holdings (25 Nov and 4 Dec 2026): per-name exposure, sectors (illustrative), top-10, overlap, SPY weight changes; ports 5206 / 50083. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project
