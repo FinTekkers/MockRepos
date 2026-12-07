@@ -25,6 +25,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`fx-forwards/`](fx-forwards/) | none (starter) | FX spot closes, SOFR, cross rates, CIP forward points, value dates on two holiday calendars, small UI; ports 5180 / 50058. Mocks Security.Search, Price.Search |
 | [`position-recon/`](position-recon/) | none (starter) | Trader book vs custodian view of the SOMA portfolio with seeded breaks; matching, tolerances, break table; ports 5183 / 50060. Mocks Position.Search (two portfolios) |
 | [`risk-limits/`](risk-limits/) | none (starter) | DV01 / duration / concentration limits on the 40 largest SOMA positions, warn and breach, pre-trade safeguard with an alert log; ports 5182 / 50059. Mocks Position.Search, Security.Search, Price.Search, Valuation.RunValuation (replay) |
+| [`var-calculator/`](var-calculator/) | none (starter) | Historical and parametric VaR / expected shortfall for SPY, XLK, TQQQ, BTCUSD holdings, 10-day scaling, exceptions backtest; ports 5188 / 50065. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

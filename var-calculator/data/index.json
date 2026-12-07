@@ -1,0 +1,70 @@
+{
+  "recordedAt": "2026-12-07T19:57:54.540Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "window": {
+    "from": "2023-12-01T00:00:00Z",
+    "to": "2026-12-05T23:59:59Z"
+  },
+  "tickers": {
+    "SPY": {
+      "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+      "productType": 23,
+      "file": "prices/SPY.jsonl",
+      "rows": 755,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "442.756989"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "728.080017"
+      }
+    },
+    "XLK": {
+      "securityUuid": "fb5b5505-8882-5750-a170-30da72239b5d",
+      "productType": 23,
+      "file": "prices/XLK.jsonl",
+      "rows": 755,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "91.057373"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "160.809998"
+      }
+    },
+    "TQQQ": {
+      "securityUuid": "6da69201-6d90-5dc1-8849-ca1868d9156e",
+      "productType": 23,
+      "file": "prices/TQQQ.jsonl",
+      "rows": 755,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "21.413149"
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "49.389999"
+      }
+    },
+    "BTCUSD": {
+      "securityUuid": "0e1678d0-db36-5e5b-b8f1-05c593771aa0",
+      "productType": 50,
+      "file": "prices/BTCUSD.jsonl",
+      "rows": 1101,
+      "first": {
+        "asOf": "2023-12-01T00:00:00Z",
+        "price": "38688.75"
+      },
+      "last": {
+        "asOf": "2026-12-05T00:00:00Z",
+        "price": "43018.335938"
+      }
+    }
+  }
+}

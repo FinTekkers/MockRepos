@@ -1,0 +1,11 @@
+{
+  "name": "Illustrative growth book",
+  "illustrative": true,
+  "note": "ILLUSTRATIVE holdings, hand-picked round numbers so the VaR maths has a portfolio. Not anyone's real positions and not FinTekkers data. The closes the VaR uses are recorded FinTekkers market data (data/prices/).",
+  "holdings": [
+    { "ticker": "SPY", "quantity": 1000 },
+    { "ticker": "XLK", "quantity": 2000 },
+    { "ticker": "TQQQ", "quantity": 3000 },
+    { "ticker": "BTCUSD", "quantity": 2 }
+  ]
+}
