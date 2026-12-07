@@ -1,0 +1,47 @@
+{
+  "about": "ILLUSTRATIVE counterparties, exposures, thresholds, minimum transfer amounts, rounding and posted face amounts, invented for the example; not FinTekkers or market data. The posted securities are real Treasuries, valued at recorded FedInvest prices (data/prices/). We are the secured party: each counterparty owes us `exposure` and has posted the listed Treasuries to us. The pool is the same on both dates.",
+  "counterparties": [
+    {
+      "id": "cpty-a",
+      "name": "Counterparty A (short-dated pool)",
+      "threshold": "0",
+      "minimumTransfer": "250000",
+      "rounding": "10000",
+      "exposure": { "2026-11-18": "61000000", "2026-11-25": "62500000" },
+      "collateral": [
+        { "cusip": "912797WN3", "face": "15000000" },
+        { "cusip": "91282CKR1", "face": "20000000" },
+        { "cusip": "91282CMF5", "face": "15000000" },
+        { "cusip": "91282CQZ7", "face": "10000000" }
+      ]
+    },
+    {
+      "id": "cpty-b",
+      "name": "Counterparty B (intermediate pool)",
+      "threshold": "1000000",
+      "minimumTransfer": "500000",
+      "rounding": "100000",
+      "exposure": { "2026-11-18": "44000000", "2026-11-25": "44000000" },
+      "collateral": [
+        { "cusip": "91282CPP0", "face": "10000000" },
+        { "cusip": "91282CJX0", "face": "12000000" },
+        { "cusip": "91282CPZ8", "face": "15000000" },
+        { "cusip": "912810PW2", "face": "8000000" }
+      ]
+    },
+    {
+      "id": "cpty-c",
+      "name": "Counterparty C (long-dated pool)",
+      "threshold": "2000000",
+      "minimumTransfer": "500000",
+      "rounding": "100000",
+      "exposure": { "2026-11-18": "33000000", "2026-11-25": "31000000" },
+      "collateral": [
+        { "cusip": "91282CLW9", "face": "10000000" },
+        { "cusip": "912810UL0", "face": "12000000" },
+        { "cusip": "912810UR7", "face": "10000000" },
+        { "cusip": "912810SL3", "face": "8000000" }
+      ]
+    }
+  ]
+}

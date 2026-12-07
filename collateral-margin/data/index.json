@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-12-07T20:24:32.178Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "liveSecuritySearch": {
+    "TBILL": 1719,
+    "TREASURY_NOTE": 1135,
+    "TREASURY_BOND": 158
+  },
+  "dates": {
+    "2026-11-25": {
+      "file": "prices/2026-11-25.jsonl",
+      "livePrices": 991,
+      "rows": 12
+    },
+    "2026-11-18": {
+      "file": "prices/2026-11-18.jsonl",
+      "livePrices": 984,
+      "rows": 12
+    }
+  },
+  "securities": {
+    "file": "securities.jsonl",
+    "rows": 12
+  }
+}

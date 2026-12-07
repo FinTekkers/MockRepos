@@ -1,0 +1,18 @@
+{
+  "about": "ILLUSTRATIVE haircut schedule, not a FinTekkers, clearing-house or regulatory schedule. Haircut = fraction of market value (clean + accrued) taken off, by product type and remaining maturity in years (actual days / 365 from the valuation date): the first bucket with maxYears >= the remaining maturity applies. A security outside every bucket is ineligible.",
+  "schedule": {
+    "bill": [{ "maxYears": 1, "haircut": "0.005" }],
+    "note": [
+      { "maxYears": 1, "haircut": "0.005" },
+      { "maxYears": 5, "haircut": "0.02" },
+      { "maxYears": 10, "haircut": "0.03" }
+    ],
+    "bond": [
+      { "maxYears": 1, "haircut": "0.005" },
+      { "maxYears": 5, "haircut": "0.02" },
+      { "maxYears": 10, "haircut": "0.03" },
+      { "maxYears": 20, "haircut": "0.05" },
+      { "maxYears": 30, "haircut": "0.07" }
+    ]
+  }
+}
