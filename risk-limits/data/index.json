@@ -1,0 +1,88 @@
+{
+  "recordedAt": "2026-12-07T19:44:40.650Z",
+  "recordedFrom": {
+    "ledgerService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083",
+    "valuationService": "127.0.0.1:8080"
+  },
+  "package": "@fintekkers/ledger-models@1.1.77",
+  "asOf": "2026-12-02",
+  "portfolio": "Federal Reserve SOMA Holdings",
+  "selection": {
+    "topN": 40,
+    "productTypes": [
+      "TREASURY_NOTE",
+      "TREASURY_BOND",
+      "TBILL"
+    ],
+    "priceLookbackDays": 7,
+    "text": "The 40 largest of 436 positions by face, among TREASURY_NOTE, TREASURY_BOND, TBILL maturing after 2026-12-02"
+  },
+  "book": 40,
+  "securitySearches": 40,
+  "priceSearches": 40,
+  "valuations": 40,
+  "positionSearch": {
+    "file": "positions.jsonl",
+    "rows": 436,
+    "chunks": [
+      436
+    ],
+    "readable": {
+      "objectType": 124,
+      "version": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "operationType": 4,
+      "positionType": 1,
+      "positionView": 1,
+      "fieldsList": [
+        53,
+        54,
+        52,
+        56,
+        62
+      ],
+      "measuresList": [
+        1
+      ],
+      "filterFields": {
+        "objectType": 10,
+        "version": {
+          "major": 0,
+          "minor": 0,
+          "patch": 1
+        },
+        "filtersList": [
+          {
+            "field": 60,
+            "enumValue": 0,
+            "stringValue": "Federal Reserve SOMA Holdings",
+            "operator": 1
+          },
+          {
+            "field": 30,
+            "fieldValuePacked": {
+              "typeUrl": "type.googleapis.com/fintekkers.models.util.LocalDateProto",
+              "value": "COoPEAwYAg=="
+            },
+            "enumValue": 0,
+            "stringValue": "",
+            "operator": 4
+          }
+        ]
+      },
+      "asOf": {
+        "timestamp": {
+          "seconds": 1796255999,
+          "nanos": 0
+        },
+        "timeZone": "America/New_York"
+      }
+    },
+    "request": "CHwSAhgBUASgAQGoAQHyAQU1NjQ4PvoBAQGCAnsIChICGAGqASQIPDIdRmVkZXJhbCBSZXNlcnZlIFNPTUEgSG9sZGluZ3OgAQGqAUsIHiJECjl0eXBlLmdvb2dsZWFwaXMuY29tL2ZpbnRla2tlcnMubW9kZWxzLnV0aWwuTG9jYWxEYXRlUHJvdG8SBwjqDxAMGAKgAQSKAhoKBgj/4cLYBhIQQW1lcmljYS9OZXdfWW9yaw==",
+    "responseHeader": "CH0SAhgB"
+  }
+}

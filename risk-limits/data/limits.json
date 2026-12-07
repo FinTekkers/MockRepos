@@ -1,0 +1,31 @@
+{
+  "_doc": "Risk limits for the starter book (see README: Limits). Illustrative levels, set against the recorded book of 2 Dec 2026 so that one limit breaches and one warns. max is the breach level: dollars for TOTAL_DV01 and SECURITY_DV01, percent of gross market value for CONCENTRATION, years for MODIFIED_DURATION. A limit is WARN from warnAt x max (a limit may set its own warnAt) and BREACH above max.",
+  "warnAt": 0.8,
+  "limits": [
+    {
+      "id": "portfolio-dv01",
+      "label": "Portfolio DV01",
+      "kind": "TOTAL_DV01",
+      "max": 800000000
+    },
+    {
+      "id": "security-dv01",
+      "label": "DV01 per security",
+      "kind": "SECURITY_DV01",
+      "max": 28500000
+    },
+    {
+      "id": "product-type-concentration",
+      "label": "Concentration by product type",
+      "kind": "CONCENTRATION",
+      "by": "productType",
+      "max": 60
+    },
+    {
+      "id": "modified-duration",
+      "label": "Modified duration (MV-weighted)",
+      "kind": "MODIFIED_DURATION",
+      "max": 8.5
+    }
+  ]
+}

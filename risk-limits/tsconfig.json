@@ -1,0 +1,15 @@
+{
+  // For tsx (the mock server and the recorder). The web app has its own
+  // web/tsconfig.json. Server code under web/src/lib imports with relative
+  // paths, so the recorder and the mock need no path aliases.
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["shared", "mock-services", "scripts"]
+}
