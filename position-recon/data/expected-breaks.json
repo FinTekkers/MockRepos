@@ -1,0 +1,106 @@
+{
+  "2026-12-04": [
+    {
+      "key": "CUSIP 912797VA2",
+      "category": "MISSING_AT_TRADER",
+      "hasDiff": true,
+      "seeded": false,
+      "what": "Timing (real): in the settlement-date cut (17122312800, matures 2026-12-03) but no longer in the trade-date cut: the transaction that closed it settles after the as-of date."
+    },
+    {
+      "key": "CUSIP 912797WE3",
+      "category": "MISSING_AT_CUSTODIAN",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: removed from the custodian view."
+    },
+    {
+      "key": "CUSIP 912828YX2",
+      "category": "QUANTITY_BREAK",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: custodian quantity 25000000 lower (MV scaled to match)."
+    },
+    {
+      "key": "CUSIP 912797VG9",
+      "category": "PRICE_BREAK",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: custodian market value 10 bp higher (implied price about +0.1)."
+    },
+    {
+      "key": "CUSIP 91282CDQ1",
+      "category": "MATCHED",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: custodian market value 0.2 bp higher, inside the 0.5 bp tolerance."
+    },
+    {
+      "key": "CUSIP 912797WF0",
+      "category": "MATCHED",
+      "hasDiff": false,
+      "seeded": true,
+      "custodianKeySource": "ISIN",
+      "what": "Seeded: the custodian reports it by ISIN US912797WF00; the key maps it back to the CUSIP."
+    },
+    {
+      "key": "CUSIP 912797WX1",
+      "category": "MISSING_AT_TRADER",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: a real SOMA holding maturing 2027-05-06, outside the trader book's window, added to the custodian view."
+    }
+  ],
+  "2026-11-27": [
+    {
+      "key": "CUSIP 912797SU2",
+      "category": "MISSING_AT_TRADER",
+      "hasDiff": true,
+      "seeded": false,
+      "what": "Timing (real): in the settlement-date cut (24436749400, matures 2026-11-27) but no longer in the trade-date cut: the transaction that closed it settles after the as-of date."
+    },
+    {
+      "key": "CUSIP 912797VZ7",
+      "category": "MISSING_AT_CUSTODIAN",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: removed from the custodian view."
+    },
+    {
+      "key": "CUSIP 912828YU8",
+      "category": "QUANTITY_BREAK",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: custodian quantity 25000000 lower (MV scaled to match)."
+    },
+    {
+      "key": "CUSIP 912797VA2",
+      "category": "PRICE_BREAK",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: custodian market value 10 bp higher (implied price about +0.1)."
+    },
+    {
+      "key": "CUSIP 91282CDK4",
+      "category": "MATCHED",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: custodian market value 0.2 bp higher, inside the 0.5 bp tolerance."
+    },
+    {
+      "key": "CUSIP 912797WE3",
+      "category": "MATCHED",
+      "hasDiff": false,
+      "seeded": true,
+      "custodianKeySource": "ISIN",
+      "what": "Seeded: the custodian reports it by ISIN US912797WE35; the key maps it back to the CUSIP."
+    },
+    {
+      "key": "CUSIP 912797WX1",
+      "category": "MISSING_AT_TRADER",
+      "hasDiff": true,
+      "seeded": true,
+      "what": "Seeded: a real SOMA holding maturing 2027-05-06, outside the trader book's window, added to the custodian view."
+    }
+  ]
+}

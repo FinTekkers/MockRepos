@@ -1,0 +1,24 @@
+{
+  "portfolios": [
+    {
+      "name": "Federal Reserve SOMA Holdings",
+      "label": "Trader book",
+      "role": "trader",
+      "basis": "TRADE_DATE"
+    },
+    {
+      "name": "SOMA Custodian Statement",
+      "label": "Custodian",
+      "role": "custodian",
+      "basis": "SETTLEMENT_DATE",
+      "recordedFrom": "Federal Reserve SOMA Holdings"
+    }
+  ],
+  "asOfs": ["2026-12-04", "2026-11-27"],
+  "maturityOnOrBefore": "2027-04-30",
+  "tolerance": {
+    "quantity": "0",
+    "price": "0.01",
+    "marketValueBp": "0.5"
+  }
+}
