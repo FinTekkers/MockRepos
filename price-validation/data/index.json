@@ -1,0 +1,154 @@
+{
+  "recordedAt": "2026-12-07T20:23:27.832Z",
+  "recordedFrom": {
+    "securityService": "127.0.0.1:8082",
+    "priceService": "127.0.0.1:8083"
+  },
+  "package": "@fintekkers/ledger-models",
+  "window": {
+    "from": "2026-06-01T00:00:00Z",
+    "to": "2026-12-05T23:59:59Z"
+  },
+  "series": {
+    "912797TM9": {
+      "securityUuid": "01970ad3-4176-4ce9-a5f4-b13758879d5f",
+      "productType": 1,
+      "file": "prices/912797TM9.jsonl",
+      "rows": 132,
+      "withBidAsk": 6,
+      "withoutPrice": 1,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "97.67",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": null,
+        "bid": "99.452",
+        "ask": "99.452667"
+      }
+    },
+    "91282CJN2": {
+      "securityUuid": "3dfa1140-cbbd-451f-b7f9-796f10d0abff",
+      "productType": 2,
+      "file": "prices/91282CJN2.jsonl",
+      "rows": 129,
+      "withBidAsk": 6,
+      "withoutPrice": 1,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "100.6875",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": null,
+        "bid": "99.21875",
+        "ask": "99.21875"
+      }
+    },
+    "91282CPJ4": {
+      "securityUuid": "238013dc-d679-4a54-ab6d-e06f8f05d202",
+      "productType": 2,
+      "file": "prices/91282CPJ4.jsonl",
+      "rows": 129,
+      "withBidAsk": 6,
+      "withoutPrice": 1,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "96.46875",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": null,
+        "bid": "92.96875",
+        "ask": "92.984375"
+      }
+    },
+    "912810UP1": {
+      "securityUuid": "e1c962b6-db4a-4627-9d4c-bc70cf9a5f53",
+      "productType": 3,
+      "file": "prices/912810UP1.jsonl",
+      "rows": 129,
+      "withBidAsk": 6,
+      "withoutPrice": 1,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "94.28125",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": null,
+        "bid": "88.9375",
+        "ask": "88.953125"
+      }
+    },
+    "SPY": {
+      "securityUuid": "3c167669-bcad-538a-bc6d-b7e65e5b215e",
+      "productType": 23,
+      "file": "prices/SPY.jsonl",
+      "rows": 131,
+      "withBidAsk": 0,
+      "withoutPrice": 0,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "754.716675",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-12-04T00:00:00Z",
+        "price": "728.080017",
+        "bid": null,
+        "ask": null
+      }
+    },
+    "BTCUSD": {
+      "securityUuid": "0e1678d0-db36-5e5b-b8f1-05c593771aa0",
+      "productType": 50,
+      "file": "prices/BTCUSD.jsonl",
+      "rows": 188,
+      "withBidAsk": 0,
+      "withoutPrice": 0,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "71319.773438",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-12-05T00:00:00Z",
+        "price": "43018.335938",
+        "bid": null,
+        "ask": null
+      }
+    },
+    "EUR/USD": {
+      "securityUuid": "ba10bc1f-ff83-5327-b5fe-fc9095f9571c",
+      "productType": 41,
+      "file": "prices/EUR-USD.jsonl",
+      "rows": 92,
+      "withBidAsk": 0,
+      "withoutPrice": 0,
+      "first": {
+        "asOf": "2026-06-01T00:00:00Z",
+        "price": "1.1624",
+        "bid": null,
+        "ask": null
+      },
+      "last": {
+        "asOf": "2026-10-09T00:00:00Z",
+        "price": "1.1193",
+        "bid": null,
+        "ask": null
+      }
+    }
+  }
+}

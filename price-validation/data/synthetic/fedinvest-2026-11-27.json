@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "label": "SYNTHETIC: FedInvest end-of-day file for 27 Nov 2026 with END OF DAY = 0 on every row",
+  "note": "Reproduces a real production incident: from 27 Nov 2026 FedInvest published END OF DAY = 0 on every row, and the FinTekkers loader of the time skipped zero prices, so it silently stored nothing for the day (market-data-inputs MDI-183, 6 Dec 2026, now stores the BUY/SELL quotes and warns). This file is NOT a copy of the FedInvest file: it holds only the four CUSIPs this project records. BUY and SELL are the ask and bid FinTekkers holds for 27 Nov 2026 (data/prices/*.jsonl); END OF DAY is 0, as FedInvest published it.",
+  "source": "FedInvest",
+  "date": "2026-11-27",
+  "rows": [
+    { "cusip": "912797TM9", "buy": 99.375139, "sell": 99.373611, "endOfDay": 0 },
+    { "cusip": "91282CJN2", "buy": 99.390625, "sell": 99.375, "endOfDay": 0 },
+    { "cusip": "91282CPJ4", "buy": 93.578125, "sell": 93.5625, "endOfDay": 0 },
+    { "cusip": "912810UP1", "buy": 89.53125, "sell": 89.5, "endOfDay": 0 }
+  ]
+}

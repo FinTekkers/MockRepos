@@ -1,0 +1,7 @@
+{
+  "note": "Hand-written holiday lists for the recorded window (June to December 2026), weekdays only. NYSE: the exchange's published 2026 holidays. SIFMA: SIFMA's recommended US bond market full closes for 2026, which the FedInvest end-of-day file follows (NYSE's list plus Columbus Day and Veterans Day). Early closes are not listed. Not market data; reference dates.",
+  "holidays": {
+    "NYSE": ["2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25"],
+    "SIFMA": ["2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-12-25"]
+  }
+}
