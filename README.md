@@ -22,6 +22,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`corporate-bond/`](corporate-bond/) | [/free/corporate-bond/crwv-2030](https://www.fintekkers.org/free/corporate-bond/crwv-2030) (CoreWeave 9.25% 2030: calculator, cash flows, price/yield sweep) | Security.Search, Valuation.RunValuation (replay) |
 | [`etf/`](etf/) | [/free/etf/spy](https://www.fintekkers.org/free/etf/spy), [/free/etf/tqqq](https://www.fintekkers.org/free/etf/tqqq) (shares outstanding, flows vs market move, fee revenue) | Security.Search, SecurityMetric.Search, SecurityMetric.GetLatest |
 | [`request/`](request/) | [/free/request](https://www.fintekkers.org/free/request) (request-a-free-analysis form; mails to a local `outbox/`) | none (no gRPC; Gmail SMTP replaced by an outbox mock) |
+| [`fx-forwards/`](fx-forwards/) | none (starter) | FX spot closes, SOFR, cross rates, CIP forward points, value dates on two holiday calendars, small UI; ports 5180 / 50058. Mocks Security.Search, Price.Search |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

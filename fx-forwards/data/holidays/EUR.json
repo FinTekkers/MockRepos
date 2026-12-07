@@ -1,0 +1,65 @@
+{
+  "currency": "EUR",
+  "centre": "TARGET (Eurosystem)",
+  "source": "TARGET2 closing days: 1 Jan, Good Friday, Easter Monday, 1 May, 25 and 26 Dec; never moved.",
+  "from": 2025,
+  "to": 2027,
+  "holidays": [
+    {
+      "date": "2025-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2025-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Christmas Holiday"
+    },
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday"
+    }
+  ]
+}

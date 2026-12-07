@@ -1,0 +1,12 @@
+{
+  "illustrative": true,
+  "note": "ILLUSTRATIVE ONLY, NOT MARKET DATA. FinTekkers holds no deposit or OIS rates for EUR, GBP, JPY, CHF, CAD or AUD. These round numbers (percent per annum, simple, on each currency's money-market basis) exist only so the forward-points maths has inputs. USD is not here: the page uses the recorded SOFR fixing. Replace with a real curve before using the output for anything.",
+  "rates": {
+    "EUR": { "ON": 1.90, "1W": 1.90, "1M": 1.92, "2M": 1.94, "3M": 1.96, "6M": 2.00, "1Y": 2.05 },
+    "GBP": { "ON": 3.75, "1W": 3.75, "1M": 3.72, "2M": 3.70, "3M": 3.68, "6M": 3.60, "1Y": 3.50 },
+    "JPY": { "ON": 0.75, "1W": 0.75, "1M": 0.77, "2M": 0.79, "3M": 0.80, "6M": 0.85, "1Y": 0.90 },
+    "CHF": { "ON": 0.00, "1W": 0.00, "1M": 0.00, "2M": 0.00, "3M": 0.00, "6M": 0.02, "1Y": 0.05 },
+    "CAD": { "ON": 2.25, "1W": 2.25, "1M": 2.25, "2M": 2.25, "3M": 2.25, "6M": 2.30, "1Y": 2.35 },
+    "AUD": { "ON": 3.60, "1W": 3.60, "1M": 3.62, "2M": 3.64, "3M": 3.65, "6M": 3.70, "1Y": 3.75 }
+  }
+}

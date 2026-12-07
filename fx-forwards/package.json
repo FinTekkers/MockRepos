@@ -1,0 +1,38 @@
+{
+  "name": "fintekkers-mock-fx-forwards",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone, offline starter project: FX spot and forward points, cross rates and settlement dates on holiday calendars, over recorded FinTekkers FX closes and mock gRPC services.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "cd web && svelte-kit sync",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "test": "vitest run",
+    "test:offline": "sh scripts/test-offline.sh",
+    "check": "cd web && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "mock": "node --import ./shared/offline-guard.mjs node_modules/tsx/dist/cli.mjs mock-services/src/server.ts",
+    "web": "cd web && node --import ../shared/offline-guard.mjs ../node_modules/vite/bin/vite.js dev",
+    "record": "tsx scripts/record.ts"
+  },
+  "dependencies": {
+    "@fintekkers/ledger-models": "1.1.77",
+    "@fontsource/ibm-plex-mono": "^5.0.0",
+    "@fontsource/ibm-plex-sans": "^5.0.0",
+    "@grpc/grpc-js": "^1.10.0",
+    "google-protobuf": "^4.0.2"
+  },
+  "devDependencies": {
+    "@sveltejs/kit": "^2.5.0",
+    "@sveltejs/vite-plugin-svelte": "^3.0.0",
+    "svelte": "^4.2.0",
+    "svelte-check": "^3.6.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.1.0",
+    "vitest": "^2.0.0"
+  }
+}
