@@ -37,6 +37,7 @@ lockfile, README and scripts, and can be copied out on its own.
 | [`fix-parser/`](fix-parser/) | none (starter) | REST API: FIX 4.4 parse/validate (BodyLength, CheckSum, required tags for D/8/F) and ExecutionReport fill to TransactionProto; port 5193. No gRPC |
 | [`options-pricer/`](options-pricer/) | none (starter) | Black-Scholes-Merton call/put with greeks, implied-vol solver, put-call parity and strategy payoff charts (SPY spot, SOFR defaults); port 5194. No gRPC |
 | [`realized-vol/`](realized-vol/) | none (starter) | Rolling 20/60/120-day realized vol, EWMA (0.94) and vol cone for SPY, XLK, TQQQ, BTCUSD; ports 5195 / 50072. Mocks Security.Search, Price.Search |
+| [`repo-calculator/`](repo-calculator/) | none (starter) | REST API: repo/reverse repo quotes (haircut or margin ratio, ACT/360, open repo re-rating, manufactured coupons) and mark-to-market margin calls; port 5198. No gRPC |
 | [`loan-amortization/`](loan-amortization/) | none (starter: REST API, no UI) | Mortgage and private-loan schedules, payoff quotes; port 5181. No gRPC (FinTekkers has no loan model yet) |
 
 ## Running a project

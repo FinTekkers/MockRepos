@@ -1,0 +1,64 @@
+{
+  "about": "ILLUSTRATIVE sample repo trades. The trades, face amounts, repo rates, spreads, haircuts and margins are invented for the examples; they are not FinTekkers or market trades. The collateral terms and clean prices are real: FedInvest end-of-day prices for 18 and 25 Nov 2026, copied from MockRepos yield-curve/data (recorded from FinTekkers price-service 2026-12-07). The open repo's rates are SOFR + 5 bp, with SOFR fixings 18 Nov - 3 Dec 2026 copied from MockRepos sofr-compounding/data/prices/SOFR.jsonl (recorded from FinTekkers price-service 2026-12-07).",
+  "trades": [
+    {
+      "id": "ust-10y-term-repo",
+      "name": "Term repo: we repo out $25mm UST 4.125% Feb-2036, 14 days at 3.92%, 2% haircut",
+      "direction": "repo",
+      "collateral": { "cusip": "91282CPZ8", "kind": "note", "coupon": "4.125", "maturityDate": "2036-02-15", "face": "25000000" },
+      "cleanPrice": "93.15625",
+      "startDate": "2026-11-18",
+      "endDate": "2026-12-02",
+      "repoRate": "0.0392",
+      "haircut": "0.02",
+      "example": { "mtm": { "valuationDate": "2026-11-25", "valuationPrice": "95.03125" } }
+    },
+    {
+      "id": "ust-2y-reverse-across-coupon",
+      "name": "Reverse repo: we lend cash against $50mm UST 3.5% Dec-2028, 30 days at 3.95%, 102% initial margin; the 15 Dec coupon is passed back",
+      "direction": "reverse",
+      "collateral": { "cusip": "91282CPP0", "kind": "note", "coupon": "3.5", "maturityDate": "2028-12-15", "face": "50000000" },
+      "cleanPrice": "97.46875",
+      "startDate": "2026-11-18",
+      "endDate": "2026-12-18",
+      "repoRate": "0.0395",
+      "initialMargin": "1.02",
+      "example": { "mtm": { "valuationDate": "2026-11-25", "valuationPrice": "97.875" } }
+    },
+    {
+      "id": "ust-bill-open-repo",
+      "name": "Open repo: we repo out $100mm UST bill Jan-2027 at SOFR + 5 bp, re-rated daily, 0.5% haircut",
+      "direction": "repo",
+      "collateral": { "cusip": "912797WN3", "kind": "bill", "maturityDate": "2027-01-05", "face": "100000000" },
+      "cleanPrice": "99.461333",
+      "startDate": "2026-11-18",
+      "rateFixings": [
+        { "date": "2026-11-18", "rate": "0.0395" },
+        { "date": "2026-11-19", "rate": "0.0396" },
+        { "date": "2026-11-20", "rate": "0.0397" },
+        { "date": "2026-11-23", "rate": "0.0397" },
+        { "date": "2026-11-24", "rate": "0.0399" },
+        { "date": "2026-11-25", "rate": "0.0400" },
+        { "date": "2026-11-27", "rate": "0.0403" },
+        { "date": "2026-11-30", "rate": "0.0408" },
+        { "date": "2026-12-01", "rate": "0.0407" },
+        { "date": "2026-12-02", "rate": "0.0404" },
+        { "date": "2026-12-03", "rate": "0.0398" }
+      ],
+      "haircut": "0.005",
+      "example": { "closeDate": "2026-12-04", "mtm": { "valuationDate": "2026-11-25", "valuationPrice": "99.536472" } }
+    },
+    {
+      "id": "ust-30y-reverse",
+      "name": "Reverse repo: we lend cash against $20mm UST 4.75% Feb-2056, 30 days at 4.00%, 5% haircut, $100,000 minimum transfer",
+      "direction": "reverse",
+      "collateral": { "cusip": "912810UR7", "kind": "bond", "coupon": "4.75", "maturityDate": "2056-02-15", "face": "20000000" },
+      "cleanPrice": "90.0",
+      "startDate": "2026-11-18",
+      "endDate": "2026-12-18",
+      "repoRate": "0.0400",
+      "haircut": "0.05",
+      "example": { "mtm": { "valuationDate": "2026-11-25", "valuationPrice": "92.875", "minimumTransfer": "100000" } }
+    }
+  ]
+}
